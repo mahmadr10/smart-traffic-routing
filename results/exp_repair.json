@@ -1,0 +1,682 @@
+[
+ {
+  "instance": "setA-01",
+  "method": "none",
+  "budget": 51,
+  "used": 0,
+  "mlu_t1": 0.45006917562724014,
+  "mlu": 0.9293838998211091,
+  "seconds": 2.0400038920342922e-05,
+  "evals": 0
+ },
+ {
+  "instance": "setA-01",
+  "method": "greedy",
+  "budget": 51,
+  "used": 20,
+  "mlu_t1": 0.45006917562724014,
+  "mlu": 0.9293838998211091,
+  "seconds": 0.12264449999202043,
+  "evals": 929
+ },
+ {
+  "instance": "setA-01",
+  "method": "knapsack",
+  "budget": 51,
+  "used": 4,
+  "mlu_t1": 0.45006917562724014,
+  "mlu": 0.9293838998211091,
+  "seconds": 0.022395599982701242,
+  "evals": 154
+ },
+ {
+  "instance": "setA-01",
+  "method": "truncate",
+  "budget": 51,
+  "used": 42,
+  "mlu_t1": 0.45006917562724014,
+  "mlu": 0.9293838998211091,
+  "seconds": 0.423042899928987,
+  "evals": 3531
+ },
+ {
+  "instance": "setA-02",
+  "method": "none",
+  "budget": 63,
+  "used": 0,
+  "mlu_t1": 0.9030747093023255,
+  "mlu": 0.9030747093023255,
+  "seconds": 2.2000051103532314e-05,
+  "evals": 0
+ },
+ {
+  "instance": "setA-02",
+  "method": "greedy",
+  "budget": 63,
+  "used": 0,
+  "mlu_t1": 0.9030747093023255,
+  "mlu": 0.9030747093023255,
+  "seconds": 0.005148099968209863,
+  "evals": 34
+ },
+ {
+  "instance": "setA-02",
+  "method": "knapsack",
+  "budget": 63,
+  "used": 0,
+  "mlu_t1": 0.9030747093023255,
+  "mlu": 0.9030747093023255,
+  "seconds": 0.006713300012052059,
+  "evals": 34
+ },
+ {
+  "instance": "setA-02",
+  "method": "truncate",
+  "budget": 63,
+  "used": 24,
+  "mlu_t1": 0.9030747093023255,
+  "mlu": 0.9030747093023255,
+  "seconds": 0.13447079993784428,
+  "evals": 1182
+ },
+ {
+  "instance": "setA-03",
+  "method": "none",
+  "budget": 53,
+  "used": 0,
+  "mlu_t1": 0.6235112195121951,
+  "mlu": 0.9435434146341464,
+  "seconds": 2.0300038158893585e-05,
+  "evals": 0
+ },
+ {
+  "instance": "setA-03",
+  "method": "greedy",
+  "budget": 53,
+  "used": 12,
+  "mlu_t1": 0.41408124999999996,
+  "mlu": 0.9435434146341464,
+  "seconds": 0.06190109997987747,
+  "evals": 448
+ },
+ {
+  "instance": "setA-03",
+  "method": "knapsack",
+  "budget": 53,
+  "used": 3,
+  "mlu_t1": 0.4546774509803922,
+  "mlu": 0.9435434146341464,
+  "seconds": 0.01889930001925677,
+  "evals": 106
+ },
+ {
+  "instance": "setA-03",
+  "method": "truncate",
+  "budget": 53,
+  "used": 24,
+  "mlu_t1": 0.41408124999999996,
+  "mlu": 0.9435434146341464,
+  "seconds": 0.16773190000094473,
+  "evals": 1560
+ },
+ {
+  "instance": "setA-04",
+  "method": "none",
+  "budget": 44,
+  "used": 0,
+  "mlu_t1": 0.5828095477386934,
+  "mlu": 0.5828095477386934,
+  "seconds": 2.650008536875248e-05,
+  "evals": 0
+ },
+ {
+  "instance": "setA-04",
+  "method": "greedy",
+  "budget": 44,
+  "used": 0,
+  "mlu_t1": 0.5828095477386934,
+  "mlu": 0.5828095477386934,
+  "seconds": 0.028039599885232747,
+  "evals": 207
+ },
+ {
+  "instance": "setA-04",
+  "method": "knapsack",
+  "budget": 44,
+  "used": 0,
+  "mlu_t1": 0.5828095477386934,
+  "mlu": 0.5828095477386934,
+  "seconds": 0.032267200062051415,
+  "evals": 207
+ },
+ {
+  "instance": "setA-04",
+  "method": "truncate",
+  "budget": 44,
+  "used": 44,
+  "mlu_t1": 0.5828095477386934,
+  "mlu": 0.5828095477386934,
+  "seconds": 1.4570348999695852,
+  "evals": 11782
+ },
+ {
+  "instance": "setA-06",
+  "method": "none",
+  "budget": 13,
+  "used": 0,
+  "mlu_t1": 0.09577466000000001,
+  "mlu": 0.10140846,
+  "seconds": 2.4000066332519054e-05,
+  "evals": 0
+ },
+ {
+  "instance": "setA-06",
+  "method": "greedy",
+  "budget": 13,
+  "used": 13,
+  "mlu_t1": 0.09577466000000001,
+  "mlu": 0.10140846,
+  "seconds": 0.22541640000417829,
+  "evals": 1268
+ },
+ {
+  "instance": "setA-06",
+  "method": "knapsack",
+  "budget": 13,
+  "used": 6,
+  "mlu_t1": 0.09577466000000001,
+  "mlu": 0.10140846,
+  "seconds": 0.05395460000727326,
+  "evals": 343
+ },
+ {
+  "instance": "setA-06",
+  "method": "truncate",
+  "budget": 13,
+  "used": 11,
+  "mlu_t1": 0.09577466000000001,
+  "mlu": 0.10140846,
+  "seconds": 7.934073599986732,
+  "evals": 50203
+ },
+ {
+  "instance": "setA-07",
+  "method": "none",
+  "budget": 90,
+  "used": 0,
+  "mlu_t1": 0.7090549152542374,
+  "mlu": 0.9079894409937886,
+  "seconds": 3.130000550299883e-05,
+  "evals": 0
+ },
+ {
+  "instance": "setA-07",
+  "method": "greedy",
+  "budget": 90,
+  "used": 0,
+  "mlu_t1": 0.7090549152542374,
+  "mlu": 0.9079894409937886,
+  "seconds": 0.007220700033940375,
+  "evals": 33
+ },
+ {
+  "instance": "setA-07",
+  "method": "knapsack",
+  "budget": 90,
+  "used": 0,
+  "mlu_t1": 0.7090549152542374,
+  "mlu": 0.9079894409937886,
+  "seconds": 0.012974800076335669,
+  "evals": 33
+ },
+ {
+  "instance": "setA-07",
+  "method": "truncate",
+  "budget": 90,
+  "used": 28,
+  "mlu_t1": 0.7090549152542374,
+  "mlu": 0.9079894409937886,
+  "seconds": 0.3107377999695018,
+  "evals": 1852
+ },
+ {
+  "instance": "setA-08",
+  "method": "none",
+  "budget": 13,
+  "used": 0,
+  "mlu_t1": 0.3068683358943422,
+  "mlu": 0.3189036974295927,
+  "seconds": 3.660004585981369e-05,
+  "evals": 0
+ },
+ {
+  "instance": "setA-08",
+  "method": "greedy",
+  "budget": 13,
+  "used": 3,
+  "mlu_t1": 0.3068683358943422,
+  "mlu": 0.3189036974295927,
+  "seconds": 0.025359799969010055,
+  "evals": 135
+ },
+ {
+  "instance": "setA-08",
+  "method": "knapsack",
+  "budget": 13,
+  "used": 0,
+  "mlu_t1": 0.3068683358943422,
+  "mlu": 0.3189036974295927,
+  "seconds": 0.01915249996818602,
+  "evals": 98
+ },
+ {
+  "instance": "setA-08",
+  "method": "truncate",
+  "budget": 13,
+  "used": 13,
+  "mlu_t1": 0.3068683358943422,
+  "mlu": 0.3189036974295927,
+  "seconds": 0.36301699990872294,
+  "evals": 2323
+ },
+ {
+  "instance": "setA-09",
+  "method": "none",
+  "budget": 18,
+  "used": 0,
+  "mlu_t1": 0.84965,
+  "mlu": 0.84965,
+  "seconds": 4.409998655319214e-05,
+  "evals": 0
+ },
+ {
+  "instance": "setA-09",
+  "method": "greedy",
+  "budget": 18,
+  "used": 3,
+  "mlu_t1": 0.84965,
+  "mlu": 0.84965,
+  "seconds": 0.005944999982602894,
+  "evals": 5
+ },
+ {
+  "instance": "setA-09",
+  "method": "knapsack",
+  "budget": 18,
+  "used": 0,
+  "mlu_t1": 0.84965,
+  "mlu": 0.84965,
+  "seconds": 0.003955999971367419,
+  "evals": 3
+ },
+ {
+  "instance": "setA-09",
+  "method": "truncate",
+  "budget": 18,
+  "used": 13,
+  "mlu_t1": 0.84965,
+  "mlu": 0.84965,
+  "seconds": 0.12080489995423704,
+  "evals": 644
+ },
+ {
+  "instance": "setA-11",
+  "method": "none",
+  "budget": 89,
+  "used": 0,
+  "mlu_t1": 0.7857889570552148,
+  "mlu": 0.7857889570552148,
+  "seconds": 3.850006032735109e-05,
+  "evals": 0
+ },
+ {
+  "instance": "setA-11",
+  "method": "greedy",
+  "budget": 89,
+  "used": 3,
+  "mlu_t1": 0.7857889570552148,
+  "mlu": 0.7857889570552148,
+  "seconds": 0.09405669989064336,
+  "evals": 263
+ },
+ {
+  "instance": "setA-11",
+  "method": "knapsack",
+  "budget": 89,
+  "used": 0,
+  "mlu_t1": 0.7857889570552148,
+  "mlu": 0.7857889570552148,
+  "seconds": 0.0925783000420779,
+  "evals": 211
+ },
+ {
+  "instance": "setA-11",
+  "method": "truncate",
+  "budget": 89,
+  "used": 29,
+  "mlu_t1": 0.7857889570552148,
+  "mlu": 0.7857889570552148,
+  "seconds": 0.7479725000448525,
+  "evals": 1976
+ },
+ {
+  "instance": "setA-12",
+  "method": "none",
+  "budget": 13,
+  "used": 0,
+  "mlu_t1": 0.8798725921431821,
+  "mlu": 0.8798725921431821,
+  "seconds": 3.650004509836435e-05,
+  "evals": 0
+ },
+ {
+  "instance": "setA-12",
+  "method": "greedy",
+  "budget": 13,
+  "used": 3,
+  "mlu_t1": 0.8798725921431821,
+  "mlu": 0.8798725921431821,
+  "seconds": 0.03824889997486025,
+  "evals": 79
+ },
+ {
+  "instance": "setA-12",
+  "method": "knapsack",
+  "budget": 13,
+  "used": 0,
+  "mlu_t1": 0.8798725921431821,
+  "mlu": 0.8798725921431821,
+  "seconds": 0.011571699986234307,
+  "evals": 40
+ },
+ {
+  "instance": "setA-12",
+  "method": "truncate",
+  "budget": 13,
+  "used": 12,
+  "mlu_t1": 0.8798725921431821,
+  "mlu": 0.8798725921431821,
+  "seconds": 0.3154865000396967,
+  "evals": 1272
+ },
+ {
+  "instance": "setA-13",
+  "method": "none",
+  "budget": 12,
+  "used": 0,
+  "mlu_t1": 0.0410256,
+  "mlu": 0.0410256,
+  "seconds": 3.820005804300308e-05,
+  "evals": 0
+ },
+ {
+  "instance": "setA-13",
+  "method": "greedy",
+  "budget": 12,
+  "used": 12,
+  "mlu_t1": 0.0410256,
+  "mlu": 0.0410256,
+  "seconds": 1.144951399997808,
+  "evals": 3685
+ },
+ {
+  "instance": "setA-13",
+  "method": "knapsack",
+  "budget": 12,
+  "used": 0,
+  "mlu_t1": 0.0410256,
+  "mlu": 0.0410256,
+  "seconds": 0.24877249996643513,
+  "evals": 1446
+ },
+ {
+  "instance": "setA-13",
+  "method": "truncate",
+  "budget": 12,
+  "used": 12,
+  "mlu_t1": 0.0410256,
+  "mlu": 0.0410256,
+  "seconds": 30.059734600014053,
+  "evals": 147004
+ },
+ {
+  "instance": "setA-14",
+  "method": "none",
+  "budget": 13,
+  "used": 0,
+  "mlu_t1": 0.5176214518119601,
+  "mlu": 0.5176214518119601,
+  "seconds": 3.600004129111767e-05,
+  "evals": 0
+ },
+ {
+  "instance": "setA-14",
+  "method": "greedy",
+  "budget": 13,
+  "used": 0,
+  "mlu_t1": 0.5176214518119601,
+  "mlu": 0.5176214518119601,
+  "seconds": 0.027117300080135465,
+  "evals": 150
+ },
+ {
+  "instance": "setA-14",
+  "method": "knapsack",
+  "budget": 13,
+  "used": 0,
+  "mlu_t1": 0.5176214518119601,
+  "mlu": 0.5176214518119601,
+  "seconds": 0.022649799939244986,
+  "evals": 150
+ },
+ {
+  "instance": "setA-14",
+  "method": "truncate",
+  "budget": 13,
+  "used": 11,
+  "mlu_t1": 0.5176214518119601,
+  "mlu": 0.5176214518119601,
+  "seconds": 1.1476756000192836,
+  "evals": 4132
+ },
+ {
+  "instance": "setA-15",
+  "method": "none",
+  "budget": 54,
+  "used": 0,
+  "mlu_t1": 0.8986958083832336,
+  "mlu": 0.8986958083832336,
+  "seconds": 4.600000102072954e-05,
+  "evals": 0
+ },
+ {
+  "instance": "setA-15",
+  "method": "greedy",
+  "budget": 54,
+  "used": 0,
+  "mlu_t1": 0.8986958083832336,
+  "mlu": 0.8986958083832336,
+  "seconds": 0.0036712000146508217,
+  "evals": 0
+ },
+ {
+  "instance": "setA-15",
+  "method": "knapsack",
+  "budget": 54,
+  "used": 0,
+  "mlu_t1": 0.8986958083832336,
+  "mlu": 0.8986958083832336,
+  "seconds": 0.00370260002091527,
+  "evals": 0
+ },
+ {
+  "instance": "setA-15",
+  "method": "truncate",
+  "budget": 54,
+  "used": 28,
+  "mlu_t1": 0.8986958083832336,
+  "mlu": 0.8986958083832336,
+  "seconds": 0.1231892000650987,
+  "evals": 232
+ },
+ {
+  "instance": "setA-16",
+  "method": "none",
+  "budget": 13,
+  "used": 0,
+  "mlu_t1": 0.1311475,
+  "mlu": 0.1311475,
+  "seconds": 4.290009383112192e-05,
+  "evals": 0
+ },
+ {
+  "instance": "setA-16",
+  "method": "greedy",
+  "budget": 13,
+  "used": 12,
+  "mlu_t1": 0.1311475,
+  "mlu": 0.1311475,
+  "seconds": 1.473334199981764,
+  "evals": 4094
+ },
+ {
+  "instance": "setA-16",
+  "method": "knapsack",
+  "budget": 13,
+  "used": 0,
+  "mlu_t1": 0.1311475,
+  "mlu": 0.1311475,
+  "seconds": 0.1069253000896424,
+  "evals": 475
+ },
+ {
+  "instance": "setA-16",
+  "method": "truncate",
+  "budget": 13,
+  "used": 13,
+  "mlu_t1": 0.1311475,
+  "mlu": 0.1311475,
+  "seconds": 30.058399000088684,
+  "evals": 177650
+ },
+ {
+  "instance": "setA-18",
+  "method": "none",
+  "budget": 89,
+  "used": 0,
+  "mlu_t1": 0.9999987654320986,
+  "mlu": 0.9999987654320986,
+  "seconds": 4.0199956856667995e-05,
+  "evals": 0
+ },
+ {
+  "instance": "setA-18",
+  "method": "greedy",
+  "budget": 89,
+  "used": 0,
+  "mlu_t1": 0.9999987654320986,
+  "mlu": 0.9999987654320986,
+  "seconds": 0.01212120009586215,
+  "evals": 0
+ },
+ {
+  "instance": "setA-18",
+  "method": "knapsack",
+  "budget": 89,
+  "used": 0,
+  "mlu_t1": 0.9999987654320986,
+  "mlu": 0.9999987654320986,
+  "seconds": 0.01848149998113513,
+  "evals": 0
+ },
+ {
+  "instance": "setA-18",
+  "method": "truncate",
+  "budget": 89,
+  "used": 88,
+  "mlu_t1": 0.9999987654320986,
+  "mlu": 0.9999987654320986,
+  "seconds": 0.6716284999856725,
+  "evals": 1708
+ },
+ {
+  "instance": "setA-19",
+  "method": "none",
+  "budget": 13,
+  "used": 0,
+  "mlu_t1": 0.08653392499999991,
+  "mlu": 0.08653392499999991,
+  "seconds": 2.7699978090822697e-05,
+  "evals": 0
+ },
+ {
+  "instance": "setA-19",
+  "method": "greedy",
+  "budget": 13,
+  "used": 12,
+  "mlu_t1": 0.08618268000000003,
+  "mlu": 0.08641684499999999,
+  "seconds": 4.1119015999138355,
+  "evals": 12323
+ },
+ {
+  "instance": "setA-19",
+  "method": "knapsack",
+  "budget": 13,
+  "used": 13,
+  "mlu_t1": 0.086416855,
+  "mlu": 0.086416855,
+  "seconds": 0.470564299961552,
+  "evals": 3521
+ },
+ {
+  "instance": "setA-19",
+  "method": "truncate",
+  "budget": 13,
+  "used": 11,
+  "mlu_t1": 0.08641683499999998,
+  "mlu": 0.08641684499999999,
+  "seconds": 30.197993699926883,
+  "evals": 276427
+ },
+ {
+  "instance": "setA-20",
+  "method": "none",
+  "budget": 90,
+  "used": 0,
+  "mlu_t1": 0.7459536697247705,
+  "mlu": 0.991312385321101,
+  "seconds": 6.959994789212942e-05,
+  "evals": 0
+ },
+ {
+  "instance": "setA-20",
+  "method": "greedy",
+  "budget": 90,
+  "used": 3,
+  "mlu_t1": 0.7459536697247705,
+  "mlu": 0.991312385321101,
+  "seconds": 0.22867790004238486,
+  "evals": 625
+ },
+ {
+  "instance": "setA-20",
+  "method": "knapsack",
+  "budget": 90,
+  "used": 0,
+  "mlu_t1": 0.7459536697247705,
+  "mlu": 0.991312385321101,
+  "seconds": 0.16788770002312958,
+  "evals": 625
+ },
+ {
+  "instance": "setA-20",
+  "method": "truncate",
+  "budget": 90,
+  "used": 48,
+  "mlu_t1": 0.7459536697247705,
+  "mlu": 0.991312385321101,
+  "seconds": 1.215747799957171,
+  "evals": 10928
+ }
+]

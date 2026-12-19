@@ -1,0 +1,578 @@
+[
+ {
+  "instance": "setA-04",
+  "mode": "robust",
+  "budget": 0,
+  "used": 0,
+  "mlu_t0": 0.4795597989949748,
+  "mlu_t1": 0.5828095477386934,
+  "mlu": 0.5828095477386934
+ },
+ {
+  "instance": "setA-04",
+  "mode": "robust",
+  "budget": 3,
+  "used": 0,
+  "mlu_t0": 0.4795597989949748,
+  "mlu_t1": 0.5828095477386934,
+  "mlu": 0.5828095477386934
+ },
+ {
+  "instance": "setA-04",
+  "mode": "robust",
+  "budget": 6,
+  "used": 0,
+  "mlu_t0": 0.4795597989949748,
+  "mlu_t1": 0.5828095477386934,
+  "mlu": 0.5828095477386934
+ },
+ {
+  "instance": "setA-04",
+  "mode": "robust",
+  "budget": 13,
+  "used": 0,
+  "mlu_t0": 0.4795597989949748,
+  "mlu_t1": 0.5828095477386934,
+  "mlu": 0.5828095477386934
+ },
+ {
+  "instance": "setA-04",
+  "mode": "robust",
+  "budget": 30,
+  "used": 0,
+  "mlu_t0": 0.4795597989949748,
+  "mlu_t1": 0.5828095477386934,
+  "mlu": 0.5828095477386934
+ },
+ {
+  "instance": "setA-04",
+  "mode": "robust",
+  "budget": 60,
+  "used": 0,
+  "mlu_t0": 0.4795597989949748,
+  "mlu_t1": 0.5828095477386934,
+  "mlu": 0.5828095477386934
+ },
+ {
+  "instance": "setA-04",
+  "mode": "robust",
+  "budget": 90,
+  "used": 0,
+  "mlu_t0": 0.4795597989949748,
+  "mlu_t1": 0.5828095477386934,
+  "mlu": 0.5828095477386934
+ },
+ {
+  "instance": "setA-04",
+  "mode": "robust",
+  "budget": 150,
+  "used": 0,
+  "mlu_t0": 0.4795597989949748,
+  "mlu_t1": 0.5828095477386934,
+  "mlu": 0.5828095477386934
+ },
+ {
+  "instance": "setA-04",
+  "mode": "myopic",
+  "budget": 0,
+  "used": 0,
+  "mlu_t0": 0.4591193467336683,
+  "mlu_t1": 0.9547253846153847,
+  "mlu": 0.9547253846153847
+ },
+ {
+  "instance": "setA-04",
+  "mode": "myopic",
+  "budget": 3,
+  "used": 3,
+  "mlu_t0": 0.4591193467336683,
+  "mlu_t1": 0.8695249999999999,
+  "mlu": 0.8695249999999999
+ },
+ {
+  "instance": "setA-04",
+  "mode": "myopic",
+  "budget": 6,
+  "used": 6,
+  "mlu_t0": 0.4591193467336683,
+  "mlu_t1": 0.6354138461538462,
+  "mlu": 0.6354138461538462
+ },
+ {
+  "instance": "setA-04",
+  "mode": "myopic",
+  "budget": 13,
+  "used": 12,
+  "mlu_t0": 0.4591193467336683,
+  "mlu_t1": 0.5854301507537689,
+  "mlu": 0.5854301507537689
+ },
+ {
+  "instance": "setA-04",
+  "mode": "myopic",
+  "budget": 30,
+  "used": 28,
+  "mlu_t0": 0.4591193467336683,
+  "mlu_t1": 0.5854301507537689,
+  "mlu": 0.5854301507537689
+ },
+ {
+  "instance": "setA-04",
+  "mode": "myopic",
+  "budget": 60,
+  "used": 37,
+  "mlu_t0": 0.4591193467336683,
+  "mlu_t1": 0.5854301507537689,
+  "mlu": 0.5854301507537689
+ },
+ {
+  "instance": "setA-04",
+  "mode": "myopic",
+  "budget": 90,
+  "used": 37,
+  "mlu_t0": 0.4591193467336683,
+  "mlu_t1": 0.5854301507537689,
+  "mlu": 0.5854301507537689
+ },
+ {
+  "instance": "setA-04",
+  "mode": "myopic",
+  "budget": 150,
+  "used": 37,
+  "mlu_t0": 0.4591193467336683,
+  "mlu_t1": 0.5854301507537689,
+  "mlu": 0.5854301507537689
+ },
+ {
+  "instance": "setA-09",
+  "mode": "robust",
+  "budget": 0,
+  "used": 0,
+  "mlu_t0": 0.5053842105263158,
+  "mlu_t1": 0.84965,
+  "mlu": 0.84965
+ },
+ {
+  "instance": "setA-09",
+  "mode": "robust",
+  "budget": 3,
+  "used": 0,
+  "mlu_t0": 0.5053842105263158,
+  "mlu_t1": 0.84965,
+  "mlu": 0.84965
+ },
+ {
+  "instance": "setA-09",
+  "mode": "robust",
+  "budget": 6,
+  "used": 4,
+  "mlu_t0": 0.5053842105263158,
+  "mlu_t1": 0.84965,
+  "mlu": 0.84965
+ },
+ {
+  "instance": "setA-09",
+  "mode": "robust",
+  "budget": 13,
+  "used": 4,
+  "mlu_t0": 0.5053842105263158,
+  "mlu_t1": 0.84965,
+  "mlu": 0.84965
+ },
+ {
+  "instance": "setA-09",
+  "mode": "robust",
+  "budget": 30,
+  "used": 4,
+  "mlu_t0": 0.5053842105263158,
+  "mlu_t1": 0.84965,
+  "mlu": 0.84965
+ },
+ {
+  "instance": "setA-09",
+  "mode": "robust",
+  "budget": 60,
+  "used": 4,
+  "mlu_t0": 0.5053842105263158,
+  "mlu_t1": 0.84965,
+  "mlu": 0.84965
+ },
+ {
+  "instance": "setA-09",
+  "mode": "robust",
+  "budget": 90,
+  "used": 4,
+  "mlu_t0": 0.5053842105263158,
+  "mlu_t1": 0.84965,
+  "mlu": 0.84965
+ },
+ {
+  "instance": "setA-09",
+  "mode": "robust",
+  "budget": 150,
+  "used": 4,
+  "mlu_t0": 0.5053842105263158,
+  "mlu_t1": 0.84965,
+  "mlu": 0.84965
+ },
+ {
+  "instance": "setA-09",
+  "mode": "myopic",
+  "budget": 0,
+  "used": 0,
+  "mlu_t0": 0.5053842105263158,
+  "mlu_t1": 1.2361943005181348,
+  "mlu": 1.2361943005181348
+ },
+ {
+  "instance": "setA-09",
+  "mode": "myopic",
+  "budget": 3,
+  "used": 3,
+  "mlu_t0": 0.5053842105263158,
+  "mlu_t1": 0.84965,
+  "mlu": 0.84965
+ },
+ {
+  "instance": "setA-09",
+  "mode": "myopic",
+  "budget": 6,
+  "used": 3,
+  "mlu_t0": 0.5053842105263158,
+  "mlu_t1": 0.84965,
+  "mlu": 0.84965
+ },
+ {
+  "instance": "setA-09",
+  "mode": "myopic",
+  "budget": 13,
+  "used": 7,
+  "mlu_t0": 0.5053842105263158,
+  "mlu_t1": 0.84965,
+  "mlu": 0.84965
+ },
+ {
+  "instance": "setA-09",
+  "mode": "myopic",
+  "budget": 30,
+  "used": 7,
+  "mlu_t0": 0.5053842105263158,
+  "mlu_t1": 0.84965,
+  "mlu": 0.84965
+ },
+ {
+  "instance": "setA-09",
+  "mode": "myopic",
+  "budget": 60,
+  "used": 7,
+  "mlu_t0": 0.5053842105263158,
+  "mlu_t1": 0.84965,
+  "mlu": 0.84965
+ },
+ {
+  "instance": "setA-09",
+  "mode": "myopic",
+  "budget": 90,
+  "used": 7,
+  "mlu_t0": 0.5053842105263158,
+  "mlu_t1": 0.84965,
+  "mlu": 0.84965
+ },
+ {
+  "instance": "setA-09",
+  "mode": "myopic",
+  "budget": 150,
+  "used": 7,
+  "mlu_t0": 0.5053842105263158,
+  "mlu_t1": 0.84965,
+  "mlu": 0.84965
+ },
+ {
+  "instance": "setA-13",
+  "mode": "robust",
+  "budget": 0,
+  "used": 0,
+  "mlu_t0": 0.03888885,
+  "mlu_t1": 0.0410256,
+  "mlu": 0.0410256
+ },
+ {
+  "instance": "setA-13",
+  "mode": "robust",
+  "budget": 3,
+  "used": 3,
+  "mlu_t0": 0.03888885,
+  "mlu_t1": 0.0410256,
+  "mlu": 0.0410256
+ },
+ {
+  "instance": "setA-13",
+  "mode": "robust",
+  "budget": 6,
+  "used": 6,
+  "mlu_t0": 0.03888885,
+  "mlu_t1": 0.0410256,
+  "mlu": 0.0410256
+ },
+ {
+  "instance": "setA-13",
+  "mode": "robust",
+  "budget": 13,
+  "used": 12,
+  "mlu_t0": 0.03888885,
+  "mlu_t1": 0.0410256,
+  "mlu": 0.0410256
+ },
+ {
+  "instance": "setA-13",
+  "mode": "robust",
+  "budget": 30,
+  "used": 30,
+  "mlu_t0": 0.03888885,
+  "mlu_t1": 0.0410256,
+  "mlu": 0.0410256
+ },
+ {
+  "instance": "setA-13",
+  "mode": "robust",
+  "budget": 60,
+  "used": 60,
+  "mlu_t0": 0.03888885,
+  "mlu_t1": 0.0410256,
+  "mlu": 0.0410256
+ },
+ {
+  "instance": "setA-13",
+  "mode": "robust",
+  "budget": 90,
+  "used": 88,
+  "mlu_t0": 0.03888885,
+  "mlu_t1": 0.0410256,
+  "mlu": 0.0410256
+ },
+ {
+  "instance": "setA-13",
+  "mode": "robust",
+  "budget": 150,
+  "used": 148,
+  "mlu_t0": 0.03888885,
+  "mlu_t1": 0.0410256,
+  "mlu": 0.0410256
+ },
+ {
+  "instance": "setA-13",
+  "mode": "myopic",
+  "budget": 0,
+  "used": 0,
+  "mlu_t0": 0.03888885,
+  "mlu_t1": 0.162393,
+  "mlu": 0.162393
+ },
+ {
+  "instance": "setA-13",
+  "mode": "myopic",
+  "budget": 3,
+  "used": 3,
+  "mlu_t0": 0.03888885,
+  "mlu_t1": 0.1239315,
+  "mlu": 0.1239315
+ },
+ {
+  "instance": "setA-13",
+  "mode": "myopic",
+  "budget": 6,
+  "used": 6,
+  "mlu_t0": 0.03888885,
+  "mlu_t1": 0.08546999999999999,
+  "mlu": 0.08546999999999999
+ },
+ {
+  "instance": "setA-13",
+  "mode": "myopic",
+  "budget": 13,
+  "used": 12,
+  "mlu_t0": 0.03888885,
+  "mlu_t1": 0.07051275,
+  "mlu": 0.07051275
+ },
+ {
+  "instance": "setA-13",
+  "mode": "myopic",
+  "budget": 30,
+  "used": 30,
+  "mlu_t0": 0.03888885,
+  "mlu_t1": 0.045085425000000026,
+  "mlu": 0.045085425000000026
+ },
+ {
+  "instance": "setA-13",
+  "mode": "myopic",
+  "budget": 60,
+  "used": 59,
+  "mlu_t0": 0.03888885,
+  "mlu_t1": 0.04123927500000002,
+  "mlu": 0.04123927500000002
+ },
+ {
+  "instance": "setA-13",
+  "mode": "myopic",
+  "budget": 90,
+  "used": 89,
+  "mlu_t0": 0.03888885,
+  "mlu_t1": 0.0410256,
+  "mlu": 0.0410256
+ },
+ {
+  "instance": "setA-13",
+  "mode": "myopic",
+  "budget": 150,
+  "used": 148,
+  "mlu_t0": 0.03888885,
+  "mlu_t1": 0.0410256,
+  "mlu": 0.0410256
+ },
+ {
+  "instance": "setA-16",
+  "mode": "robust",
+  "budget": 0,
+  "used": 0,
+  "mlu_t0": 0.11065570000000001,
+  "mlu_t1": 0.1311475,
+  "mlu": 0.1311475
+ },
+ {
+  "instance": "setA-16",
+  "mode": "robust",
+  "budget": 3,
+  "used": 0,
+  "mlu_t0": 0.11065570000000001,
+  "mlu_t1": 0.1311475,
+  "mlu": 0.1311475
+ },
+ {
+  "instance": "setA-16",
+  "mode": "robust",
+  "budget": 6,
+  "used": 0,
+  "mlu_t0": 0.11065570000000001,
+  "mlu_t1": 0.1311475,
+  "mlu": 0.1311475
+ },
+ {
+  "instance": "setA-16",
+  "mode": "robust",
+  "budget": 13,
+  "used": 0,
+  "mlu_t0": 0.11065570000000001,
+  "mlu_t1": 0.1311475,
+  "mlu": 0.1311475
+ },
+ {
+  "instance": "setA-16",
+  "mode": "robust",
+  "budget": 30,
+  "used": 0,
+  "mlu_t0": 0.11065570000000001,
+  "mlu_t1": 0.1311475,
+  "mlu": 0.1311475
+ },
+ {
+  "instance": "setA-16",
+  "mode": "robust",
+  "budget": 60,
+  "used": 0,
+  "mlu_t0": 0.11065570000000001,
+  "mlu_t1": 0.1311475,
+  "mlu": 0.1311475
+ },
+ {
+  "instance": "setA-16",
+  "mode": "robust",
+  "budget": 90,
+  "used": 0,
+  "mlu_t0": 0.11065570000000001,
+  "mlu_t1": 0.1311475,
+  "mlu": 0.1311475
+ },
+ {
+  "instance": "setA-16",
+  "mode": "robust",
+  "budget": 150,
+  "used": 0,
+  "mlu_t0": 0.11065570000000001,
+  "mlu_t1": 0.1311475,
+  "mlu": 0.1311475
+ },
+ {
+  "instance": "setA-16",
+  "mode": "myopic",
+  "budget": 0,
+  "used": 0,
+  "mlu_t0": 0.10860650000000001,
+  "mlu_t1": 0.17418025,
+  "mlu": 0.17418025
+ },
+ {
+  "instance": "setA-16",
+  "mode": "myopic",
+  "budget": 3,
+  "used": 3,
+  "mlu_t0": 0.10860650000000001,
+  "mlu_t1": 0.16024588000000003,
+  "mlu": 0.16024588000000003
+ },
+ {
+  "instance": "setA-16",
+  "mode": "myopic",
+  "budget": 6,
+  "used": 6,
+  "mlu_t0": 0.10860650000000001,
+  "mlu_t1": 0.15737703000000003,
+  "mlu": 0.15737703000000003
+ },
+ {
+  "instance": "setA-16",
+  "mode": "myopic",
+  "budget": 13,
+  "used": 12,
+  "mlu_t0": 0.10860650000000001,
+  "mlu_t1": 0.15368845,
+  "mlu": 0.15368845
+ },
+ {
+  "instance": "setA-16",
+  "mode": "myopic",
+  "budget": 30,
+  "used": 30,
+  "mlu_t0": 0.10860650000000001,
+  "mlu_t1": 0.14631145000000004,
+  "mlu": 0.14631145000000004
+ },
+ {
+  "instance": "setA-16",
+  "mode": "myopic",
+  "budget": 60,
+  "used": 59,
+  "mlu_t0": 0.10860650000000001,
+  "mlu_t1": 0.13893440000000004,
+  "mlu": 0.13893440000000004
+ },
+ {
+  "instance": "setA-16",
+  "mode": "myopic",
+  "budget": 90,
+  "used": 88,
+  "mlu_t0": 0.10860650000000001,
+  "mlu_t1": 0.13483598999999996,
+  "mlu": 0.13483598999999996
+ },
+ {
+  "instance": "setA-16",
+  "mode": "myopic",
+  "budget": 150,
+  "used": 148,
+  "mlu_t0": 0.10860650000000001,
+  "mlu_t1": 0.1311475,
+  "mlu": 0.1311475
+ }
+]

@@ -1,0 +1,382 @@
+[
+ {
+  "instance": "setA-01",
+  "official_valid": true,
+  "our_valid": true,
+  "official_cost": 23,
+  "our_cost": 23,
+  "budget": 51,
+  "official_mlu": [
+   0.929383,
+   0.411245
+  ],
+  "our_mlu": [
+   0.929384,
+   0.411246
+  ],
+  "segments": 131,
+  "srpaths": 52,
+  "sorted_vector_max_diff": 1.0000000000287557e-06
+ },
+ {
+  "instance": "setA-02",
+  "official_valid": true,
+  "our_valid": true,
+  "official_cost": 0,
+  "our_cost": 0,
+  "budget": 63,
+  "official_mlu": [
+   0.548578,
+   0.903074
+  ],
+  "our_mlu": [
+   0.548578,
+   0.903075
+  ],
+  "segments": 128,
+  "srpaths": 56,
+  "sorted_vector_max_diff": 1.0000000000287557e-06
+ },
+ {
+  "instance": "setA-03",
+  "official_valid": true,
+  "our_valid": true,
+  "official_cost": 16,
+  "our_cost": 16,
+  "budget": 53,
+  "official_mlu": [
+   0.943543,
+   0.435924
+  ],
+  "our_mlu": [
+   0.943543,
+   0.435925
+  ],
+  "segments": 81,
+  "srpaths": 35,
+  "sorted_vector_max_diff": 1.0000000000287557e-06
+ },
+ {
+  "instance": "setA-04",
+  "official_valid": true,
+  "our_valid": true,
+  "official_cost": 0,
+  "our_cost": 0,
+  "budget": 44,
+  "official_mlu": [
+   0.479559,
+   0.582809
+  ],
+  "our_mlu": [
+   0.47956,
+   0.58281
+  ],
+  "segments": 116,
+  "srpaths": 52,
+  "sorted_vector_max_diff": 1.0000000000287557e-06
+ },
+ {
+  "instance": "setA-05",
+  "official_valid": true,
+  "our_valid": true,
+  "official_cost": 0,
+  "our_cost": 0,
+  "budget": 1,
+  "official_mlu": [
+   0.115523,
+   0.204985
+  ],
+  "our_mlu": [
+   0.115524,
+   0.204986
+  ],
+  "segments": 174,
+  "srpaths": 76,
+  "sorted_vector_max_diff": 1.000000000001e-06
+ },
+ {
+  "instance": "setA-06",
+  "official_valid": true,
+  "our_valid": true,
+  "official_cost": 13,
+  "our_cost": 13,
+  "budget": 13,
+  "official_mlu": [
+   0.098591,
+   0.084507
+  ],
+  "our_mlu": [
+   0.098592,
+   0.084507
+  ],
+  "segments": 1294,
+  "srpaths": 555,
+  "sorted_vector_max_diff": 1.000000000001e-06
+ },
+ {
+  "instance": "setA-07",
+  "official_valid": true,
+  "our_valid": true,
+  "official_cost": 0,
+  "our_cost": 0,
+  "budget": 90,
+  "official_mlu": [
+   0.907989,
+   0.665017
+  ],
+  "our_mlu": [
+   0.907989,
+   0.665017
+  ],
+  "segments": 466,
+  "srpaths": 208,
+  "sorted_vector_max_diff": 1.0000000000287557e-06
+ },
+ {
+  "instance": "setA-08",
+  "official_valid": true,
+  "our_valid": true,
+  "official_cost": 3,
+  "our_cost": 3,
+  "budget": 13,
+  "official_mlu": [
+   0.318903,
+   0.306868
+  ],
+  "our_mlu": [
+   0.318904,
+   0.306868
+  ],
+  "segments": 122,
+  "srpaths": 55,
+  "sorted_vector_max_diff": 1.0000000000287557e-06
+ },
+ {
+  "instance": "setA-09",
+  "official_valid": true,
+  "our_valid": true,
+  "official_cost": 3,
+  "our_cost": 3,
+  "budget": 18,
+  "official_mlu": [
+   0.505384,
+   0.84965
+  ],
+  "our_mlu": [
+   0.505384,
+   0.84965
+  ],
+  "segments": 354,
+  "srpaths": 159,
+  "sorted_vector_max_diff": 1.0000000000287557e-06
+ },
+ {
+  "instance": "setA-10",
+  "official_valid": true,
+  "our_valid": true,
+  "official_cost": 0,
+  "our_cost": 0,
+  "budget": 1,
+  "official_mlu": [
+   0.076087,
+   0.071739
+  ],
+  "our_mlu": [
+   0.076087,
+   0.071739
+  ],
+  "segments": 3296,
+  "srpaths": 1422,
+  "sorted_vector_max_diff": 1.000000000001e-06
+ },
+ {
+  "instance": "setA-11",
+  "official_valid": true,
+  "our_valid": true,
+  "official_cost": 0,
+  "our_cost": 0,
+  "budget": 89,
+  "official_mlu": [
+   0.6446,
+   0.785788
+  ],
+  "our_mlu": [
+   0.6446,
+   0.785789
+  ],
+  "segments": 88,
+  "srpaths": 38,
+  "sorted_vector_max_diff": 1.0000000000287557e-06
+ },
+ {
+  "instance": "setA-12",
+  "official_valid": true,
+  "our_valid": true,
+  "official_cost": 0,
+  "our_cost": 0,
+  "budget": 13,
+  "official_mlu": [
+   0.640075,
+   0.879872
+  ],
+  "our_mlu": [
+   0.640075,
+   0.879873
+  ],
+  "segments": 70,
+  "srpaths": 32,
+  "sorted_vector_max_diff": 1.0000000000287557e-06
+ },
+ {
+  "instance": "setA-13",
+  "official_valid": true,
+  "our_valid": true,
+  "official_cost": 10,
+  "our_cost": 10,
+  "budget": 12,
+  "official_mlu": [
+   0.039316,
+   0.041025
+  ],
+  "our_mlu": [
+   0.039316,
+   0.041026
+  ],
+  "segments": 4665,
+  "srpaths": 2057,
+  "sorted_vector_max_diff": 1.000000000001e-06
+ },
+ {
+  "instance": "setA-14",
+  "official_valid": true,
+  "our_valid": true,
+  "official_cost": 0,
+  "our_cost": 0,
+  "budget": 13,
+  "official_mlu": [
+   0.471077,
+   0.517621
+  ],
+  "our_mlu": [
+   0.471078,
+   0.517621
+  ],
+  "segments": 112,
+  "srpaths": 50,
+  "sorted_vector_max_diff": 1.000000000001e-06
+ },
+ {
+  "instance": "setA-15",
+  "official_valid": true,
+  "our_valid": true,
+  "official_cost": 0,
+  "our_cost": 0,
+  "budget": 54,
+  "official_mlu": [
+   0.825206,
+   0.898695
+  ],
+  "our_mlu": [
+   0.825206,
+   0.898696
+  ],
+  "segments": 22,
+  "srpaths": 10,
+  "sorted_vector_max_diff": 1.0000000000287557e-06
+ },
+ {
+  "instance": "setA-16",
+  "official_valid": true,
+  "our_valid": true,
+  "official_cost": 0,
+  "our_cost": 0,
+  "budget": 13,
+  "official_mlu": [
+   0.110655,
+   0.131147
+  ],
+  "our_mlu": [
+   0.110656,
+   0.131148
+  ],
+  "segments": 6722,
+  "srpaths": 2976,
+  "sorted_vector_max_diff": 1.000000000001e-06
+ },
+ {
+  "instance": "setA-17",
+  "official_valid": true,
+  "our_valid": true,
+  "official_cost": 0,
+  "our_cost": 0,
+  "budget": 1,
+  "official_mlu": [
+   0.424192,
+   0.365458
+  ],
+  "our_mlu": [
+   0.424192,
+   0.365458
+  ],
+  "segments": 36,
+  "srpaths": 18,
+  "sorted_vector_max_diff": 1.0000000000287557e-06
+ },
+ {
+  "instance": "setA-18",
+  "official_valid": true,
+  "our_valid": true,
+  "official_cost": 0,
+  "our_cost": 0,
+  "budget": 89,
+  "official_mlu": [
+   0.633365,
+   0.999998
+  ],
+  "our_mlu": [
+   0.633365,
+   0.999999
+  ],
+  "segments": 16,
+  "srpaths": 8,
+  "sorted_vector_max_diff": 1.0000000000287557e-06
+ },
+ {
+  "instance": "setA-19",
+  "official_valid": true,
+  "our_valid": true,
+  "official_cost": 12,
+  "our_cost": 12,
+  "budget": 13,
+  "official_mlu": [
+   0.070257,
+   0.069203
+  ],
+  "our_mlu": [
+   0.070258,
+   0.069204
+  ],
+  "segments": 12198,
+  "srpaths": 5328,
+  "sorted_vector_max_diff": 1.000000000001e-06
+ },
+ {
+  "instance": "setA-20",
+  "official_valid": true,
+  "our_valid": true,
+  "official_cost": 3,
+  "our_cost": 3,
+  "budget": 90,
+  "official_mlu": [
+   0.991312,
+   0.745953
+  ],
+  "our_mlu": [
+   0.991312,
+   0.745954
+  ],
+  "segments": 153,
+  "srpaths": 58,
+  "sorted_vector_max_diff": 1.0000000000287557e-06
+ }
+]

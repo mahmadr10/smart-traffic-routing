@@ -1,0 +1,379 @@
+Process SpawnProcess-4:
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python312\Lib\multiprocessing\process.py", line 314, in _bootstrap
+    self.run()
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python312\Lib\multiprocessing\process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\process.py", line 252, in _process_worker
+    call_item = call_queue.get(block=True)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python312\Lib\multiprocessing\queues.py", line 104, in get
+    self._sem.release()
+OSError: [WinError 6] The handle is invalid
+pool broke, retrying unfinished items
+Process SpawnProcess-5:
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python312\Lib\multiprocessing\process.py", line 314, in _bootstrap
+    self.run()
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python312\Lib\multiprocessing\process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\process.py", line 252, in _process_worker
+    call_item = call_queue.get(block=True)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python312\Lib\multiprocessing\queues.py", line 104, in get
+    self._sem.release()
+OSError: [WinError 6] The handle is invalid
+pool broke, retrying unfinished items
+{"instance": "setA-06", "label": "C4", "name": "setA-06", "routers": 100, "links": 500, "demands": 500, "time_steps": 2, "budget": [13], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.05292990000452846, "targets_r
+{"instance": "setA-06", "label": "C8", "name": "setA-06", "routers": 100, "links": 500, "demands": 500, "time_steps": 2, "budget": [13], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.06027929997071624, "targets_r
+{"instance": "setA-06", "label": "C12", "name": "setA-06", "routers": 100, "links": 500, "demands": 500, "time_steps": 2, "budget": [13], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.07113559998106211, "targets_
+{"instance": "setA-06", "label": "C20", "name": "setA-06", "routers": 100, "links": 500, "demands": 500, "time_steps": 2, "budget": [13], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.05223999998997897, "targets_
+Process SpawnProcess-13:
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python312\Lib\multiprocessing\process.py", line 314, in _bootstrap
+    self.run()
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python312\Lib\multiprocessing\process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\process.py", line 252, in _process_worker
+    call_item = call_queue.get(block=True)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python312\Lib\multiprocessing\queues.py", line 104, in get
+    self._sem.release()
+OSError: [WinError 6] The handle is invalid
+pool broke, retrying unfinished items
+Process SpawnProcess-17:
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python312\Lib\multiprocessing\process.py", line 314, in _bootstrap
+    self.run()
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python312\Lib\multiprocessing\process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\process.py", line 252, in _process_worker
+    call_item = call_queue.get(block=True)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python312\Lib\multiprocessing\queues.py", line 104, in get
+    self._sem.release()
+OSError: [WinError 6] The handle is invalid
+pool broke, retrying unfinished items
+{"instance": "setA-06", "label": "C30", "name": "setA-06", "routers": 100, "links": 500, "demands": 500, "time_steps": 2, "budget": [13], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.061616300023160875, "targets
+{"instance": "setA-13", "label": "C4", "name": "setA-13", "routers": 200, "links": 1000, "demands": 2000, "time_steps": 2, "budget": [12], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.2175053000682965, "targets_
+{"instance": "setA-13", "label": "C8", "name": "setA-13", "routers": 200, "links": 1000, "demands": 2000, "time_steps": 2, "budget": [12], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.22341249999590218, "targets
+{"instance": "setA-13", "label": "C12", "name": "setA-13", "routers": 200, "links": 1000, "demands": 2000, "time_steps": 2, "budget": [12], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.22959919995628297, "target
+{"instance": "setA-13", "label": "C20", "name": "setA-13", "routers": 200, "links": 1000, "demands": 2000, "time_steps": 2, "budget": [12], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.27793179999571294, "target
+{"instance": "setA-13", "label": "C30", "name": "setA-13", "routers": 200, "links": 1000, "demands": 2000, "time_steps": 2, "budget": [12], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.39055599994026124, "target
+{"instance": "setA-16", "label": "C4", "name": "setA-16", "routers": 250, "links": 1452, "demands": 4800, "time_steps": 2, "budget": [13], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.5179173999931663, "targets_
+{"instance": "setA-16", "label": "C8", "name": "setA-16", "routers": 250, "links": 1452, "demands": 4800, "time_steps": 2, "budget": [13], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.468882399960421, "targets_r
+{"instance": "setA-16", "label": "C12", "name": "setA-16", "routers": 250, "links": 1452, "demands": 4800, "time_steps": 2, "budget": [13], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.42443840007763356, "target
+{"instance": "setA-16", "label": "C20", "name": "setA-16", "routers": 250, "links": 1452, "demands": 4800, "time_steps": 2, "budget": [13], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.38414059998467565, "target
+{"instance": "setA-16", "label": "C30", "name": "setA-16", "routers": 250, "links": 1452, "demands": 4800, "time_steps": 2, "budget": [13], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.3189334000926465, "targets
+{"instance": "setA-19", "label": "C4", "name": "setA-19", "routers": 300, "links": 1998, "demands": 6000, "time_steps": 2, "budget": [13], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.40614400000777096, "targets
+{"instance": "setA-19", "label": "C8", "name": "setA-19", "routers": 300, "links": 1998, "demands": 6000, "time_steps": 2, "budget": [13], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.49617040005978197, "targets
+{"instance": "setA-19", "label": "C12", "name": "setA-19", "routers": 300, "links": 1998, "demands": 6000, "time_steps": 2, "budget": [13], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.4964406000217423, "targets
+{"instance": "setA-19", "label": "C20", "name": "setA-19", "routers": 300, "links": 1998, "demands": 6000, "time_steps": 2, "budget": [13], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.6062384999822825, "targets
+{"instance": "setA-19", "label": "C30", "name": "setA-19", "routers": 300, "links": 1998, "demands": 6000, "time_steps": 2, "budget": [13], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.5912148000206798, "targets
+Process SpawnProcess-37:
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python312\Lib\multiprocessing\process.py", line 314, in _bootstrap
+    self.run()
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python312\Lib\multiprocessing\process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\process.py", line 252, in _process_worker
+    call_item = call_queue.get(block=True)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python312\Lib\multiprocessing\queues.py", line 104, in get
+    self._sem.release()
+OSError: [WinError 6] The handle is invalid
+== shortlist done in 195s
+{"instance": "setA-01", "label": "hybrid", "name": "setA-01", "routers": 20, "links": 80, "demands": 40, "time_steps": 2, "budget": [51], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.0027577999280765653, "target
+{"instance": "setA-02", "label": "hybrid", "name": "setA-02", "routers": 30, "links": 150, "demands": 45, "time_steps": 2, "budget": [63], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.004797699977643788, "target
+{"instance": "setA-03", "label": "hybrid", "name": "setA-03", "routers": 50, "links": 250, "demands": 20, "time_steps": 2, "budget": [53], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.01749360002577305, "targets
+{"instance": "setA-04", "label": "hybrid", "name": "setA-04", "routers": 50, "links": 250, "demands": 200, "time_steps": 2, "budget": [44], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.01630680006928742, "target
+{"instance": "setA-05", "label": "hybrid", "name": "setA-05", "routers": 100, "links": 396, "demands": 100, "time_steps": 2, "budget": [1], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.04605849995277822, "target
+{"instance": "setA-06", "label": "hybrid", "name": "setA-06", "routers": 100, "links": 500, "demands": 500, "time_steps": 2, "budget": [13], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.05289779999293387, "targe
+{"instance": "setA-07", "label": "hybrid", "name": "setA-07", "routers": 100, "links": 500, "demands": 800, "time_steps": 2, "budget": [90], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.0836476000258699, "target
+{"instance": "setA-08", "label": "hybrid", "name": "setA-08", "routers": 150, "links": 654, "demands": 200, "time_steps": 2, "budget": [13], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.13627110002562404, "targe
+{"instance": "setA-09", "label": "hybrid", "name": "setA-09", "routers": 150, "links": 750, "demands": 200, "time_steps": 2, "budget": [18], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.41478079999797046, "targe
+{"instance": "setA-10", "label": "hybrid", "name": "setA-10", "routers": 150, "links": 966, "demands": 1000, "time_steps": 2, "budget": [1], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.5461787999374792, "target
+{"instance": "setA-11", "label": "hybrid", "name": "setA-11", "routers": 200, "links": 1000, "demands": 400, "time_steps": 2, "budget": [89], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.7023890999844298, "targe
+{"instance": "setA-12", "label": "hybrid", "name": "setA-12", "routers": 200, "links": 898, "demands": 400, "time_steps": 2, "budget": [13], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.7498829000396654, "target
+{"instance": "setA-13", "label": "hybrid", "name": "setA-13", "routers": 200, "links": 1000, "demands": 2000, "time_steps": 2, "budget": [12], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.21048539993353188, "tar
+{"instance": "setA-14", "label": "hybrid", "name": "setA-14", "routers": 250, "links": 1108, "demands": 600, "time_steps": 2, "budget": [13], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.4245872999308631, "targe
+{"instance": "setA-15", "label": "hybrid", "name": "setA-15", "routers": 250, "links": 1250, "demands": 600, "time_steps": 2, "budget": [54], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.5989128000801429, "targe
+{"instance": "setA-16", "label": "hybrid", "name": "setA-16", "routers": 250, "links": 1452, "demands": 4800, "time_steps": 2, "budget": [13], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.45082890009507537, "tar
+{"instance": "setA-17", "label": "hybrid", "name": "setA-17", "routers": 300, "links": 1270, "demands": 2000, "time_steps": 2, "budget": [1], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.4807061000028625, "targe
+{"instance": "setA-18", "label": "hybrid", "name": "setA-18", "routers": 300, "links": 1500, "demands": 2000, "time_steps": 2, "budget": [89], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.7686346999835223, "targ
+{"instance": "setA-19", "label": "hybrid", "name": "setA-19", "routers": 300, "links": 1998, "demands": 6000, "time_steps": 2, "budget": [13], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.4599140000063926, "targ
+{"instance": "setA-20", "label": "hybrid", "name": "setA-20", "routers": 400, "links": 2000, "demands": 6000, "time_steps": 2, "budget": [90], "links_down": [0, 1], "max_segments": 6, "t_paths": 1.0211812999332324, "targ
+== main done in 250s
+{"instance": "setA-01", "label": "ils", "name": "setA-01", "routers": 20, "links": 80, "demands": 40, "time_steps": 2, "budget": [51], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.009557999903336167, "targets_re
+{"instance": "setA-02", "label": "ils", "name": "setA-02", "routers": 30, "links": 150, "demands": 45, "time_steps": 2, "budget": [63], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.006892799981869757, "targets_r
+{"instance": "setA-03", "label": "ils", "name": "setA-03", "routers": 50, "links": 250, "demands": 20, "time_steps": 2, "budget": [53], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.015207899967208505, "targets_r
+{"instance": "setA-04", "label": "ils", "name": "setA-04", "routers": 50, "links": 250, "demands": 200, "time_steps": 2, "budget": [44], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.018061599927023053, "targets_
+{"instance": "setA-05", "label": "ils", "name": "setA-05", "routers": 100, "links": 396, "demands": 100, "time_steps": 2, "budget": [1], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.053500100038945675, "targets_
+{"instance": "setA-06", "label": "ils", "name": "setA-06", "routers": 100, "links": 500, "demands": 500, "time_steps": 2, "budget": [13], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.16557860001921654, "targets_
+{"instance": "setA-07", "label": "ils", "name": "setA-07", "routers": 100, "links": 500, "demands": 800, "time_steps": 2, "budget": [90], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.1534466000739485, "targets_r
+{"instance": "setA-08", "label": "ils", "name": "setA-08", "routers": 150, "links": 654, "demands": 200, "time_steps": 2, "budget": [13], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.22218120004981756, "targets_
+{"instance": "setA-09", "label": "ils", "name": "setA-09", "routers": 150, "links": 750, "demands": 200, "time_steps": 2, "budget": [18], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.2074811999918893, "targets_r
+{"instance": "setA-10", "label": "ils", "name": "setA-10", "routers": 150, "links": 966, "demands": 1000, "time_steps": 2, "budget": [1], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.2621254000114277, "targets_r
+{"instance": "setA-11", "label": "ils", "name": "setA-11", "routers": 200, "links": 1000, "demands": 400, "time_steps": 2, "budget": [89], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.3366567000048235, "targets_
+{"instance": "setA-12", "label": "ils", "name": "setA-12", "routers": 200, "links": 898, "demands": 400, "time_steps": 2, "budget": [13], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.34919929993338883, "targets_
+{"instance": "setA-13", "label": "ils", "name": "setA-13", "routers": 200, "links": 1000, "demands": 2000, "time_steps": 2, "budget": [12], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.19320050009991974, "target
+{"instance": "setA-14", "label": "ils", "name": "setA-14", "routers": 250, "links": 1108, "demands": 600, "time_steps": 2, "budget": [13], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.5748087998945266, "targets_
+{"instance": "setA-15", "label": "ils", "name": "setA-15", "routers": 250, "links": 1250, "demands": 600, "time_steps": 2, "budget": [54], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.6986308000050485, "targets_
+{"instance": "setA-16", "label": "ils", "name": "setA-16", "routers": 250, "links": 1452, "demands": 4800, "time_steps": 2, "budget": [13], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.5704009000910446, "targets
+{"instance": "setA-17", "label": "ils", "name": "setA-17", "routers": 300, "links": 1270, "demands": 2000, "time_steps": 2, "budget": [1], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.9658472998999059, "targets_
+{"instance": "setA-18", "label": "ils", "name": "setA-18", "routers": 300, "links": 1500, "demands": 2000, "time_steps": 2, "budget": [89], "links_down": [0, 1], "max_segments": 6, "t_paths": 1.6082501000491902, "targets
+{"instance": "setA-19", "label": "ils", "name": "setA-19", "routers": 300, "links": 1998, "demands": 6000, "time_steps": 2, "budget": [13], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.8036025000037625, "targets
+{"instance": "setA-20", "label": "ils", "name": "setA-20", "routers": 400, "links": 2000, "demands": 6000, "time_steps": 2, "budget": [90], "links_down": [0, 1], "max_segments": 6, "t_paths": 2.330475499969907, "targets_
+== ils done in 257s
+{"instance": "setA-01", "label": "seed1", "name": "setA-01", "routers": 20, "links": 80, "demands": 40, "time_steps": 2, "budget": [51], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.004313399898819625, "targets_
+{"instance": "setA-02", "label": "seed1", "name": "setA-02", "routers": 30, "links": 150, "demands": 45, "time_steps": 2, "budget": [63], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.006959800026379526, "targets
+{"instance": "setA-03", "label": "seed1", "name": "setA-03", "routers": 50, "links": 250, "demands": 20, "time_steps": 2, "budget": [53], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.03313909994903952, "targets_
+{"instance": "setA-04", "label": "seed1", "name": "setA-04", "routers": 50, "links": 250, "demands": 200, "time_steps": 2, "budget": [44], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.01848169998265803, "targets
+{"instance": "setA-05", "label": "seed1", "name": "setA-05", "routers": 100, "links": 396, "demands": 100, "time_steps": 2, "budget": [1], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.0339860999956727, "targets_
+{"instance": "setA-06", "label": "seed1", "name": "setA-06", "routers": 100, "links": 500, "demands": 500, "time_steps": 2, "budget": [13], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.04064150003250688, "target
+{"instance": "setA-07", "label": "seed1", "name": "setA-07", "routers": 100, "links": 500, "demands": 800, "time_steps": 2, "budget": [90], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.04240809998009354, "target
+{"instance": "setA-08", "label": "seed1", "name": "setA-08", "routers": 150, "links": 654, "demands": 200, "time_steps": 2, "budget": [13], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.07144219998735934, "target
+{"instance": "setA-09", "label": "seed1", "name": "setA-09", "routers": 150, "links": 750, "demands": 200, "time_steps": 2, "budget": [18], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.19718380004633218, "target
+{"instance": "setA-10", "label": "seed1", "name": "setA-10", "routers": 150, "links": 966, "demands": 1000, "time_steps": 2, "budget": [1], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.18537570000626147, "target
+{"instance": "setA-11", "label": "seed1", "name": "setA-11", "routers": 200, "links": 1000, "demands": 400, "time_steps": 2, "budget": [89], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.17353990010451525, "targe
+{"instance": "setA-12", "label": "seed1", "name": "setA-12", "routers": 200, "links": 898, "demands": 400, "time_steps": 2, "budget": [13], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.1603218000382185, "targets
+{"instance": "setA-13", "label": "seed1", "name": "setA-13", "routers": 200, "links": 1000, "demands": 2000, "time_steps": 2, "budget": [12], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.26195680000819266, "targ
+{"instance": "setA-14", "label": "seed1", "name": "setA-14", "routers": 250, "links": 1108, "demands": 600, "time_steps": 2, "budget": [13], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.43661360000260174, "targe
+{"instance": "setA-15", "label": "seed1", "name": "setA-15", "routers": 250, "links": 1250, "demands": 600, "time_steps": 2, "budget": [54], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.6246996999252588, "target
+{"instance": "setA-16", "label": "seed1", "name": "setA-16", "routers": 250, "links": 1452, "demands": 4800, "time_steps": 2, "budget": [13], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.49859630002174526, "targ
+{"instance": "setA-17", "label": "seed1", "name": "setA-17", "routers": 300, "links": 1270, "demands": 2000, "time_steps": 2, "budget": [1], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.5080008999211714, "target
+{"instance": "setA-18", "label": "seed1", "name": "setA-18", "routers": 300, "links": 1500, "demands": 2000, "time_steps": 2, "budget": [89], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.6597720999270678, "targe
+{"instance": "setA-19", "label": "seed1", "name": "setA-19", "routers": 300, "links": 1998, "demands": 6000, "time_steps": 2, "budget": [13], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.41678450000472367, "targ
+{"instance": "setA-20", "label": "seed1", "name": "setA-20", "routers": 400, "links": 2000, "demands": 6000, "time_steps": 2, "budget": [90], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.9165658999700099, "targe
+{"instance": "setA-01", "label": "seed2", "name": "setA-01", "routers": 20, "links": 80, "demands": 40, "time_steps": 2, "budget": [51], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.0021986999781802297, "targets
+{"instance": "setA-02", "label": "seed2", "name": "setA-02", "routers": 30, "links": 150, "demands": 45, "time_steps": 2, "budget": [63], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.004080599988810718, "targets
+{"instance": "setA-03", "label": "seed2", "name": "setA-03", "routers": 50, "links": 250, "demands": 20, "time_steps": 2, "budget": [53], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.00795599992852658, "targets_
+{"instance": "setA-04", "label": "seed2", "name": "setA-04", "routers": 50, "links": 250, "demands": 200, "time_steps": 2, "budget": [44], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.013632899965159595, "target
+{"instance": "setA-05", "label": "seed2", "name": "setA-05", "routers": 100, "links": 396, "demands": 100, "time_steps": 2, "budget": [1], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.053777400054968894, "target
+{"instance": "setA-06", "label": "seed2", "name": "setA-06", "routers": 100, "links": 500, "demands": 500, "time_steps": 2, "budget": [13], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.058650000020861626, "targe
+{"instance": "setA-07", "label": "seed2", "name": "setA-07", "routers": 100, "links": 500, "demands": 800, "time_steps": 2, "budget": [90], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.06333239993546158, "target
+{"instance": "setA-08", "label": "seed2", "name": "setA-08", "routers": 150, "links": 654, "demands": 200, "time_steps": 2, "budget": [13], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.11263399990275502, "target
+Process SpawnProcess-120:
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python312\Lib\multiprocessing\process.py", line 314, in _bootstrap
+    self.run()
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python312\Lib\multiprocessing\process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\process.py", line 252, in _process_worker
+    call_item = call_queue.get(block=True)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python312\Lib\multiprocessing\queues.py", line 104, in get
+    self._sem.release()
+OSError: [WinError 6] The handle is invalid
+pool broke, retrying unfinished items
+{"instance": "setA-09", "label": "seed2", "name": "setA-09", "routers": 150, "links": 750, "demands": 200, "time_steps": 2, "budget": [18], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.09268650005105883, "target
+{"instance": "setA-10", "label": "seed2", "name": "setA-10", "routers": 150, "links": 966, "demands": 1000, "time_steps": 2, "budget": [1], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.11964809999335557, "target
+{"instance": "setA-11", "label": "seed2", "name": "setA-11", "routers": 200, "links": 1000, "demands": 400, "time_steps": 2, "budget": [89], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.10998730000574142, "targe
+{"instance": "setA-12", "label": "seed2", "name": "setA-12", "routers": 200, "links": 898, "demands": 400, "time_steps": 2, "budget": [13], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.1300514000467956, "targets
+{"instance": "setA-13", "label": "seed2", "name": "setA-13", "routers": 200, "links": 1000, "demands": 2000, "time_steps": 2, "budget": [12], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.15104889997746795, "targ
+{"instance": "setA-14", "label": "seed2", "name": "setA-14", "routers": 250, "links": 1108, "demands": 600, "time_steps": 2, "budget": [13], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.24744080007076263, "targe
+{"instance": "setA-15", "label": "seed2", "name": "setA-15", "routers": 250, "links": 1250, "demands": 600, "time_steps": 2, "budget": [54], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.3745623000431806, "target
+{"instance": "setA-16", "label": "seed2", "name": "setA-16", "routers": 250, "links": 1452, "demands": 4800, "time_steps": 2, "budget": [13], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.2848319000331685, "targe
+{"instance": "setA-17", "label": "seed2", "name": "setA-17", "routers": 300, "links": 1270, "demands": 2000, "time_steps": 2, "budget": [1], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.5116840000264347, "target
+{"instance": "setA-18", "label": "seed2", "name": "setA-18", "routers": 300, "links": 1500, "demands": 2000, "time_steps": 2, "budget": [89], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.7433250999310985, "targe
+{"instance": "setA-19", "label": "seed2", "name": "setA-19", "routers": 300, "links": 1998, "demands": 6000, "time_steps": 2, "budget": [13], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.37682659993879497, "targ
+{"instance": "setA-20", "label": "seed2", "name": "setA-20", "routers": 400, "links": 2000, "demands": 6000, "time_steps": 2, "budget": [90], "links_down": [0, 1], "max_segments": 6, "t_paths": 1.1038277000188828, "targe
+== seeds done in 482s
+{"instance": "setA-01", "label": "ils_seed1", "name": "setA-01", "routers": 20, "links": 80, "demands": 40, "time_steps": 2, "budget": [51], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.0028463000198826194, "tar
+{"instance": "setA-02", "label": "ils_seed1", "name": "setA-02", "routers": 30, "links": 150, "demands": 45, "time_steps": 2, "budget": [63], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.008181900018826127, "tar
+{"instance": "setA-03", "label": "ils_seed1", "name": "setA-03", "routers": 50, "links": 250, "demands": 20, "time_steps": 2, "budget": [53], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.010916200000792742, "tar
+{"instance": "setA-04", "label": "ils_seed1", "name": "setA-04", "routers": 50, "links": 250, "demands": 200, "time_steps": 2, "budget": [44], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.013224599999375641, "ta
+Process SpawnProcess-141:
+Process SpawnProcess-143:
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python312\Lib\multiprocessing\process.py", line 314, in _bootstrap
+    self.run()
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python312\Lib\multiprocessing\process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\process.py", line 252, in _process_worker
+    call_item = call_queue.get(block=True)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python312\Lib\multiprocessing\queues.py", line 104, in get
+    self._sem.release()
+OSError: [WinError 6] The handle is invalid
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python312\Lib\multiprocessing\process.py", line 314, in _bootstrap
+    self.run()
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python312\Lib\multiprocessing\process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\process.py", line 252, in _process_worker
+    call_item = call_queue.get(block=True)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL\AppData\Local\Programs\Python\Python312\Lib\multiprocessing\queues.py", line 104, in get
+    self._sem.release()
+OSError: [WinError 6] The handle is invalid
+pool broke, retrying unfinished items
+{"instance": "setA-05", "label": "ils_seed1", "name": "setA-05", "routers": 100, "links": 396, "demands": 100, "time_steps": 2, "budget": [1], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.12733369995839894, "tar
+{"instance": "setA-06", "label": "ils_seed1", "name": "setA-06", "routers": 100, "links": 500, "demands": 500, "time_steps": 2, "budget": [13], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.06635889993049204, "ta
+{"instance": "setA-07", "label": "ils_seed1", "name": "setA-07", "routers": 100, "links": 500, "demands": 800, "time_steps": 2, "budget": [90], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.1262851000064984, "tar
+{"instance": "setA-08", "label": "ils_seed1", "name": "setA-08", "routers": 150, "links": 654, "demands": 200, "time_steps": 2, "budget": [13], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.21100990008562803, "ta
+{"instance": "setA-09", "label": "ils_seed1", "name": "setA-09", "routers": 150, "links": 750, "demands": 200, "time_steps": 2, "budget": [18], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.2484022999415174, "tar
+{"instance": "setA-10", "label": "ils_seed1", "name": "setA-10", "routers": 150, "links": 966, "demands": 1000, "time_steps": 2, "budget": [1], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.23561829992104322, "ta
+{"instance": "setA-11", "label": "ils_seed1", "name": "setA-11", "routers": 200, "links": 1000, "demands": 400, "time_steps": 2, "budget": [89], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.2698092999635264, "ta
+{"instance": "setA-12", "label": "ils_seed1", "name": "setA-12", "routers": 200, "links": 898, "demands": 400, "time_steps": 2, "budget": [13], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.28867439995519817, "ta
+{"instance": "setA-13", "label": "ils_seed1", "name": "setA-13", "routers": 200, "links": 1000, "demands": 2000, "time_steps": 2, "budget": [12], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.34882360009942204, "
+{"instance": "setA-14", "label": "ils_seed1", "name": "setA-14", "routers": 250, "links": 1108, "demands": 600, "time_steps": 2, "budget": [13], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.5453248000703752, "ta
+{"instance": "setA-15", "label": "ils_seed1", "name": "setA-15", "routers": 250, "links": 1250, "demands": 600, "time_steps": 2, "budget": [54], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.6723226000322029, "ta
+{"instance": "setA-16", "label": "ils_seed1", "name": "setA-16", "routers": 250, "links": 1452, "demands": 4800, "time_steps": 2, "budget": [13], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.5938564999960363, "t
+{"instance": "setA-17", "label": "ils_seed1", "name": "setA-17", "routers": 300, "links": 1270, "demands": 2000, "time_steps": 2, "budget": [1], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.7479380000149831, "ta
+{"instance": "setA-18", "label": "ils_seed1", "name": "setA-18", "routers": 300, "links": 1500, "demands": 2000, "time_steps": 2, "budget": [89], "links_down": [0, 1], "max_segments": 6, "t_paths": 1.226795099908486, "ta
+{"instance": "setA-19", "label": "ils_seed1", "name": "setA-19", "routers": 300, "links": 1998, "demands": 6000, "time_steps": 2, "budget": [13], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.8614272999111563, "t
+{"instance": "setA-20", "label": "ils_seed1", "name": "setA-20", "routers": 400, "links": 2000, "demands": 6000, "time_steps": 2, "budget": [90], "links_down": [0, 1], "max_segments": 6, "t_paths": 3.3206428999546915, "t
+{"instance": "setA-01", "label": "ils_seed2", "name": "setA-01", "routers": 20, "links": 80, "demands": 40, "time_steps": 2, "budget": [51], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.005419299937784672, "targ
+{"instance": "setA-02", "label": "ils_seed2", "name": "setA-02", "routers": 30, "links": 150, "demands": 45, "time_steps": 2, "budget": [63], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.01428270002361387, "targ
+{"instance": "setA-03", "label": "ils_seed2", "name": "setA-03", "routers": 50, "links": 250, "demands": 20, "time_steps": 2, "budget": [53], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.029337999993003905, "tar
+{"instance": "setA-04", "label": "ils_seed2", "name": "setA-04", "routers": 50, "links": 250, "demands": 200, "time_steps": 2, "budget": [44], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.028186299954541028, "ta
+{"instance": "setA-05", "label": "ils_seed2", "name": "setA-05", "routers": 100, "links": 396, "demands": 100, "time_steps": 2, "budget": [1], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.2591048999456689, "targ
+{"instance": "setA-06", "label": "ils_seed2", "name": "setA-06", "routers": 100, "links": 500, "demands": 500, "time_steps": 2, "budget": [13], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.14021330000832677, "ta
+{"instance": "setA-07", "label": "ils_seed2", "name": "setA-07", "routers": 100, "links": 500, "demands": 800, "time_steps": 2, "budget": [90], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.09667849994730204, "ta
+{"instance": "setA-08", "label": "ils_seed2", "name": "setA-08", "routers": 150, "links": 654, "demands": 200, "time_steps": 2, "budget": [13], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.16724850004538894, "ta
+{"instance": "setA-09", "label": "ils_seed2", "name": "setA-09", "routers": 150, "links": 750, "demands": 200, "time_steps": 2, "budget": [18], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.22810589999426156, "ta
+{"instance": "setA-10", "label": "ils_seed2", "name": "setA-10", "routers": 150, "links": 966, "demands": 1000, "time_steps": 2, "budget": [1], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.23598149989265949, "ta
+{"instance": "setA-11", "label": "ils_seed2", "name": "setA-11", "routers": 200, "links": 1000, "demands": 400, "time_steps": 2, "budget": [89], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.3774025000166148, "ta
+{"instance": "setA-12", "label": "ils_seed2", "name": "setA-12", "routers": 200, "links": 898, "demands": 400, "time_steps": 2, "budget": [13], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.2259105999255553, "tar
+{"instance": "setA-13", "label": "ils_seed2", "name": "setA-13", "routers": 200, "links": 1000, "demands": 2000, "time_steps": 2, "budget": [12], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.1262519999872893, "t
+{"instance": "setA-14", "label": "ils_seed2", "name": "setA-14", "routers": 250, "links": 1108, "demands": 600, "time_steps": 2, "budget": [13], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.2645945999538526, "ta
+{"instance": "setA-15", "label": "ils_seed2", "name": "setA-15", "routers": 250, "links": 1250, "demands": 600, "time_steps": 2, "budget": [54], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.3921884000301361, "ta
+{"instance": "setA-16", "label": "ils_seed2", "name": "setA-16", "routers": 250, "links": 1452, "demands": 4800, "time_steps": 2, "budget": [13], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.4144051999319345, "t
+{"instance": "setA-17", "label": "ils_seed2", "name": "setA-17", "routers": 300, "links": 1270, "demands": 2000, "time_steps": 2, "budget": [1], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.42344639997463673, "t
+{"instance": "setA-18", "label": "ils_seed2", "name": "setA-18", "routers": 300, "links": 1500, "demands": 2000, "time_steps": 2, "budget": [89], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.5905426000244915, "t
+{"instance": "setA-19", "label": "ils_seed2", "name": "setA-19", "routers": 300, "links": 1998, "demands": 6000, "time_steps": 2, "budget": [13], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.3877285000635311, "t
+{"instance": "setA-20", "label": "ils_seed2", "name": "setA-20", "routers": 400, "links": 2000, "demands": 6000, "time_steps": 2, "budget": [90], "links_down": [0, 1], "max_segments": 6, "t_paths": 1.2638881999300793, "t
+== ilsseeds done in 548s
+{"instance": "setA-01", "label": "sa", "name": "setA-01", "routers": 20, "links": 80, "demands": 40, "time_steps": 2, "budget": [51], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.002515000058338046, "targets_red
+{"instance": "setA-02", "label": "sa", "name": "setA-02", "routers": 30, "links": 150, "demands": 45, "time_steps": 2, "budget": [63], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.005076100002042949, "targets_re
+{"instance": "setA-03", "label": "sa", "name": "setA-03", "routers": 50, "links": 250, "demands": 20, "time_steps": 2, "budget": [53], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.012179900077171624, "targets_re
+{"instance": "setA-04", "label": "sa", "name": "setA-04", "routers": 50, "links": 250, "demands": 200, "time_steps": 2, "budget": [44], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.013355199946090579, "targets_r
+{"instance": "setA-05", "label": "sa", "name": "setA-05", "routers": 100, "links": 396, "demands": 100, "time_steps": 2, "budget": [1], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.02977429993916303, "targets_re
+{"instance": "setA-06", "label": "sa", "name": "setA-06", "routers": 100, "links": 500, "demands": 500, "time_steps": 2, "budget": [13], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.031026399927213788, "targets_
+{"instance": "setA-07", "label": "sa", "name": "setA-07", "routers": 100, "links": 500, "demands": 800, "time_steps": 2, "budget": [90], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.047173599945381284, "targets_
+{"instance": "setA-08", "label": "sa", "name": "setA-08", "routers": 150, "links": 654, "demands": 200, "time_steps": 2, "budget": [13], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.06841499998699874, "targets_r
+{"instance": "setA-09", "label": "sa", "name": "setA-09", "routers": 150, "links": 750, "demands": 200, "time_steps": 2, "budget": [18], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.23384330002591014, "targets_r
+{"instance": "setA-10", "label": "sa", "name": "setA-10", "routers": 150, "links": 966, "demands": 1000, "time_steps": 2, "budget": [1], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.19485990004613996, "targets_r
+{"instance": "setA-11", "label": "sa", "name": "setA-11", "routers": 200, "links": 1000, "demands": 400, "time_steps": 2, "budget": [89], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.13822709990199655, "targets_
+{"instance": "setA-12", "label": "sa", "name": "setA-12", "routers": 200, "links": 898, "demands": 400, "time_steps": 2, "budget": [13], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.2563991000643, "targets_redon
+{"instance": "setA-13", "label": "sa", "name": "setA-13", "routers": 200, "links": 1000, "demands": 2000, "time_steps": 2, "budget": [12], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.15910330007318407, "targets
+{"instance": "setA-14", "label": "sa", "name": "setA-14", "routers": 250, "links": 1108, "demands": 600, "time_steps": 2, "budget": [13], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.24173559993505478, "targets_
+{"instance": "setA-15", "label": "sa", "name": "setA-15", "routers": 250, "links": 1250, "demands": 600, "time_steps": 2, "budget": [54], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.36488669994287193, "targets_
+{"instance": "setA-16", "label": "sa", "name": "setA-16", "routers": 250, "links": 1452, "demands": 4800, "time_steps": 2, "budget": [13], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.2696691000601277, "targets_
+{"instance": "setA-17", "label": "sa", "name": "setA-17", "routers": 300, "links": 1270, "demands": 2000, "time_steps": 2, "budget": [1], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.4395998999243602, "targets_r
+{"instance": "setA-18", "label": "sa", "name": "setA-18", "routers": 300, "links": 1500, "demands": 2000, "time_steps": 2, "budget": [89], "links_down": [0, 1], "max_segments": 6, "t_paths": 1.1558332999702543, "targets_
+{"instance": "setA-19", "label": "sa", "name": "setA-19", "routers": 300, "links": 1998, "demands": 6000, "time_steps": 2, "budget": [13], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.5283627000171691, "targets_
+{"instance": "setA-20", "label": "sa", "name": "setA-20", "routers": 400, "links": 2000, "demands": 6000, "time_steps": 2, "budget": [90], "links_down": [0, 1], "max_segments": 6, "t_paths": 1.426707899896428, "targets_r
+== sa done in 190s
+{"instance": "setA-01", "label": "greedy_only", "name": "setA-01", "routers": 20, "links": 80, "demands": 40, "time_steps": 2, "budget": [51], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.0016567000420764089, "t
+{"instance": "setA-02", "label": "greedy_only", "name": "setA-02", "routers": 30, "links": 150, "demands": 45, "time_steps": 2, "budget": [63], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.004752800101414323, "t
+{"instance": "setA-03", "label": "greedy_only", "name": "setA-03", "routers": 50, "links": 250, "demands": 20, "time_steps": 2, "budget": [53], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.016578900045715272, "t
+{"instance": "setA-04", "label": "greedy_only", "name": "setA-04", "routers": 50, "links": 250, "demands": 200, "time_steps": 2, "budget": [44], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.015806299983523786, "
+{"instance": "setA-05", "label": "greedy_only", "name": "setA-05", "routers": 100, "links": 396, "demands": 100, "time_steps": 2, "budget": [1], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.05631669994909316, "t
+{"instance": "setA-06", "label": "greedy_only", "name": "setA-06", "routers": 100, "links": 500, "demands": 500, "time_steps": 2, "budget": [13], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.06860889995004982, "
+{"instance": "setA-07", "label": "greedy_only", "name": "setA-07", "routers": 100, "links": 500, "demands": 800, "time_steps": 2, "budget": [90], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.05188119993545115, "
+{"instance": "setA-08", "label": "greedy_only", "name": "setA-08", "routers": 150, "links": 654, "demands": 200, "time_steps": 2, "budget": [13], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.10306379990652204, "
+{"instance": "setA-09", "label": "greedy_only", "name": "setA-09", "routers": 150, "links": 750, "demands": 200, "time_steps": 2, "budget": [18], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.3088261999655515, "t
+{"instance": "setA-10", "label": "greedy_only", "name": "setA-10", "routers": 150, "links": 966, "demands": 1000, "time_steps": 2, "budget": [1], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.19538799999281764, "
+{"instance": "setA-11", "label": "greedy_only", "name": "setA-11", "routers": 200, "links": 1000, "demands": 400, "time_steps": 2, "budget": [89], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.21295830002054572, 
+{"instance": "setA-12", "label": "greedy_only", "name": "setA-12", "routers": 200, "links": 898, "demands": 400, "time_steps": 2, "budget": [13], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.19175500003620982, "
+{"instance": "setA-13", "label": "greedy_only", "name": "setA-13", "routers": 200, "links": 1000, "demands": 2000, "time_steps": 2, "budget": [12], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.18894759996328503,
+{"instance": "setA-14", "label": "greedy_only", "name": "setA-14", "routers": 250, "links": 1108, "demands": 600, "time_steps": 2, "budget": [13], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.23234290000982583, 
+{"instance": "setA-15", "label": "greedy_only", "name": "setA-15", "routers": 250, "links": 1250, "demands": 600, "time_steps": 2, "budget": [54], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.44644910003989935, 
+{"instance": "setA-16", "label": "greedy_only", "name": "setA-16", "routers": 250, "links": 1452, "demands": 4800, "time_steps": 2, "budget": [13], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.4197440000716597, 
+{"instance": "setA-17", "label": "greedy_only", "name": "setA-17", "routers": 300, "links": 1270, "demands": 2000, "time_steps": 2, "budget": [1], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.3707521000178531, "
+{"instance": "setA-18", "label": "greedy_only", "name": "setA-18", "routers": 300, "links": 1500, "demands": 2000, "time_steps": 2, "budget": [89], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.8832539001014084, 
+{"instance": "setA-19", "label": "greedy_only", "name": "setA-19", "routers": 300, "links": 1998, "demands": 6000, "time_steps": 2, "budget": [13], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.30462519999127835,
+{"instance": "setA-20", "label": "greedy_only", "name": "setA-20", "routers": 400, "links": 2000, "demands": 6000, "time_steps": 2, "budget": [90], "links_down": [0, 1], "max_segments": 6, "t_paths": 1.7218391998903826, 
+== greedy done in 65s
+{"instance": "setA-01", "label": "first_improvement", "name": "setA-01", "routers": 20, "links": 80, "demands": 40, "time_steps": 2, "budget": [51], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.00148910004645586
+{"instance": "setA-02", "label": "first_improvement", "name": "setA-02", "routers": 30, "links": 150, "demands": 45, "time_steps": 2, "budget": [63], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.0032818999607115
+{"instance": "setA-03", "label": "first_improvement", "name": "setA-03", "routers": 50, "links": 250, "demands": 20, "time_steps": 2, "budget": [53], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.0141672000754624
+{"instance": "setA-04", "label": "first_improvement", "name": "setA-04", "routers": 50, "links": 250, "demands": 200, "time_steps": 2, "budget": [44], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.010404700064100
+{"instance": "setA-05", "label": "first_improvement", "name": "setA-05", "routers": 100, "links": 396, "demands": 100, "time_steps": 2, "budget": [1], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.042797400034032
+{"instance": "setA-06", "label": "first_improvement", "name": "setA-06", "routers": 100, "links": 500, "demands": 500, "time_steps": 2, "budget": [13], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.04767490003723
+{"instance": "setA-07", "label": "first_improvement", "name": "setA-07", "routers": 100, "links": 500, "demands": 800, "time_steps": 2, "budget": [90], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.05909039999824
+{"instance": "setA-08", "label": "first_improvement", "name": "setA-08", "routers": 150, "links": 654, "demands": 200, "time_steps": 2, "budget": [13], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.09579689998645
+{"instance": "setA-09", "label": "first_improvement", "name": "setA-09", "routers": 150, "links": 750, "demands": 200, "time_steps": 2, "budget": [18], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.16223390004597
+{"instance": "setA-10", "label": "first_improvement", "name": "setA-10", "routers": 150, "links": 966, "demands": 1000, "time_steps": 2, "budget": [1], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.16717039991635
+{"instance": "setA-11", "label": "first_improvement", "name": "setA-11", "routers": 200, "links": 1000, "demands": 400, "time_steps": 2, "budget": [89], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.1927429999923
+{"instance": "setA-12", "label": "first_improvement", "name": "setA-12", "routers": 200, "links": 898, "demands": 400, "time_steps": 2, "budget": [13], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.16102159989532
+{"instance": "setA-13", "label": "first_improvement", "name": "setA-13", "routers": 200, "links": 1000, "demands": 2000, "time_steps": 2, "budget": [12], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.420537199941
+{"instance": "setA-14", "label": "first_improvement", "name": "setA-14", "routers": 250, "links": 1108, "demands": 600, "time_steps": 2, "budget": [13], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.6759702999843
+{"instance": "setA-15", "label": "first_improvement", "name": "setA-15", "routers": 250, "links": 1250, "demands": 600, "time_steps": 2, "budget": [54], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.9214850999414
+{"instance": "setA-16", "label": "first_improvement", "name": "setA-16", "routers": 250, "links": 1452, "demands": 4800, "time_steps": 2, "budget": [13], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.673108499962
+{"instance": "setA-17", "label": "first_improvement", "name": "setA-17", "routers": 300, "links": 1270, "demands": 2000, "time_steps": 2, "budget": [1], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.3156689000315
+{"instance": "setA-18", "label": "first_improvement", "name": "setA-18", "routers": 300, "links": 1500, "demands": 2000, "time_steps": 2, "budget": [89], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.554094299906
+{"instance": "setA-19", "label": "first_improvement", "name": "setA-19", "routers": 300, "links": 1998, "demands": 6000, "time_steps": 2, "budget": [13], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.321883099968
+{"instance": "setA-20", "label": "first_improvement", "name": "setA-20", "routers": 400, "links": 2000, "demands": 6000, "time_steps": 2, "budget": [90], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.907564499997
+== first done in 239s
+{"instance": "setA-06", "label": "T5", "name": "setA-06", "routers": 100, "links": 500, "demands": 500, "time_steps": 2, "budget": [13], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.037695699953474104, "targets_
+{"instance": "setA-06", "label": "T15", "name": "setA-06", "routers": 100, "links": 500, "demands": 500, "time_steps": 2, "budget": [13], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.04226160002872348, "targets_
+{"instance": "setA-06", "label": "T30", "name": "setA-06", "routers": 100, "links": 500, "demands": 500, "time_steps": 2, "budget": [13], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.03846800001338124, "targets_
+{"instance": "setA-06", "label": "T60", "name": "setA-06", "routers": 100, "links": 500, "demands": 500, "time_steps": 2, "budget": [13], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.03718979994300753, "targets_
+{"instance": "setA-06", "label": "T90", "name": "setA-06", "routers": 100, "links": 500, "demands": 500, "time_steps": 2, "budget": [13], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.0415812999708578, "targets_r
+{"instance": "setA-13", "label": "T5", "name": "setA-13", "routers": 200, "links": 1000, "demands": 2000, "time_steps": 2, "budget": [12], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.13266160001512617, "targets
+{"instance": "setA-13", "label": "T15", "name": "setA-13", "routers": 200, "links": 1000, "demands": 2000, "time_steps": 2, "budget": [12], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.2788285999558866, "targets
+{"instance": "setA-13", "label": "T30", "name": "setA-13", "routers": 200, "links": 1000, "demands": 2000, "time_steps": 2, "budget": [12], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.2652447000145912, "targets
+{"instance": "setA-13", "label": "T60", "name": "setA-13", "routers": 200, "links": 1000, "demands": 2000, "time_steps": 2, "budget": [12], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.22817530005704612, "target
+{"instance": "setA-13", "label": "T90", "name": "setA-13", "routers": 200, "links": 1000, "demands": 2000, "time_steps": 2, "budget": [12], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.13810370001010597, "target
+{"instance": "setA-16", "label": "T5", "name": "setA-16", "routers": 250, "links": 1452, "demands": 4800, "time_steps": 2, "budget": [13], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.2829119000816718, "targets_
+{"instance": "setA-16", "label": "T15", "name": "setA-16", "routers": 250, "links": 1452, "demands": 4800, "time_steps": 2, "budget": [13], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.18399259995203465, "target
+{"instance": "setA-16", "label": "T30", "name": "setA-16", "routers": 250, "links": 1452, "demands": 4800, "time_steps": 2, "budget": [13], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.2199587000068277, "targets
+{"instance": "setA-16", "label": "T60", "name": "setA-16", "routers": 250, "links": 1452, "demands": 4800, "time_steps": 2, "budget": [13], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.5155397000489756, "targets
+{"instance": "setA-16", "label": "T90", "name": "setA-16", "routers": 250, "links": 1452, "demands": 4800, "time_steps": 2, "budget": [13], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.2360431000124663, "targets
+{"instance": "setA-19", "label": "T5", "name": "setA-19", "routers": 300, "links": 1998, "demands": 6000, "time_steps": 2, "budget": [13], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.6356938000535592, "targets_
+{"instance": "setA-19", "label": "T15", "name": "setA-19", "routers": 300, "links": 1998, "demands": 6000, "time_steps": 2, "budget": [13], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.36731349991168827, "target
+{"instance": "setA-19", "label": "T30", "name": "setA-19", "routers": 300, "links": 1998, "demands": 6000, "time_steps": 2, "budget": [13], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.37846369994804263, "target
+{"instance": "setA-19", "label": "T60", "name": "setA-19", "routers": 300, "links": 1998, "demands": 6000, "time_steps": 2, "budget": [13], "links_down": [0, 1], "max_segments": 6, "t_paths": 0.4845323000336066, "targets
+{"instance": "setA-19", "label": "T90", "name": "setA-19", "routers": 300, "links": 1998, "demands": 6000, "time_steps": 2, "budget": [13], "links_down": [0, 1], "max_segments": 6, "t_paths": 1.0646842999849468, "targets
+== timelimit done in 257s
+{"instance": "setA-01", "method": "truncate", "budget": 51, "used": 42, "mlu_t1": 0.45006917562724014, "mlu": 0.9293838998211091, "seconds": 0.423042899928987, "evals": 3531}
+{"instance": "setA-02", "method": "truncate", "budget": 63, "used": 24, "mlu_t1": 0.9030747093023255, "mlu": 0.9030747093023255, "seconds": 0.13447079993784428, "evals": 1182}
+{"instance": "setA-03", "method": "truncate", "budget": 53, "used": 24, "mlu_t1": 0.41408124999999996, "mlu": 0.9435434146341464, "seconds": 0.16773190000094473, "evals": 1560}
+{"instance": "setA-04", "method": "truncate", "budget": 44, "used": 44, "mlu_t1": 0.5828095477386934, "mlu": 0.5828095477386934, "seconds": 1.4570348999695852, "evals": 11782}
+{"instance": "setA-06", "method": "truncate", "budget": 13, "used": 11, "mlu_t1": 0.09577466000000001, "mlu": 0.10140846, "seconds": 7.934073599986732, "evals": 50203}
+{"instance": "setA-07", "method": "truncate", "budget": 90, "used": 28, "mlu_t1": 0.7090549152542374, "mlu": 0.9079894409937886, "seconds": 0.3107377999695018, "evals": 1852}
+{"instance": "setA-08", "method": "truncate", "budget": 13, "used": 13, "mlu_t1": 0.3068683358943422, "mlu": 0.3189036974295927, "seconds": 0.36301699990872294, "evals": 2323}
+{"instance": "setA-09", "method": "truncate", "budget": 18, "used": 13, "mlu_t1": 0.84965, "mlu": 0.84965, "seconds": 0.12080489995423704, "evals": 644}
+{"instance": "setA-11", "method": "truncate", "budget": 89, "used": 29, "mlu_t1": 0.7857889570552148, "mlu": 0.7857889570552148, "seconds": 0.7479725000448525, "evals": 1976}
+{"instance": "setA-12", "method": "truncate", "budget": 13, "used": 12, "mlu_t1": 0.8798725921431821, "mlu": 0.8798725921431821, "seconds": 0.3154865000396967, "evals": 1272}
+{"instance": "setA-13", "method": "truncate", "budget": 12, "used": 12, "mlu_t1": 0.0410256, "mlu": 0.0410256, "seconds": 30.059734600014053, "evals": 147004}
+{"instance": "setA-14", "method": "truncate", "budget": 13, "used": 11, "mlu_t1": 0.5176214518119601, "mlu": 0.5176214518119601, "seconds": 1.1476756000192836, "evals": 4132}
+{"instance": "setA-15", "method": "truncate", "budget": 54, "used": 28, "mlu_t1": 0.8986958083832336, "mlu": 0.8986958083832336, "seconds": 0.1231892000650987, "evals": 232}
+{"instance": "setA-16", "method": "truncate", "budget": 13, "used": 13, "mlu_t1": 0.1311475, "mlu": 0.1311475, "seconds": 30.058399000088684, "evals": 177650}
+{"instance": "setA-18", "method": "truncate", "budget": 89, "used": 88, "mlu_t1": 0.9999987654320986, "mlu": 0.9999987654320986, "seconds": 0.6716284999856725, "evals": 1708}
+{"instance": "setA-19", "method": "truncate", "budget": 13, "used": 11, "mlu_t1": 0.08641683499999998, "mlu": 0.08641684499999999, "seconds": 30.197993699926883, "evals": 276427}
+{"instance": "setA-20", "method": "truncate", "budget": 90, "used": 48, "mlu_t1": 0.7459536697247705, "mlu": 0.991312385321101, "seconds": 1.215747799957171, "evals": 10928}
+== repair done in 154s
+{"instance": "setA-04", "mode": "myopic", "budget": 150, "used": 37, "mlu_t0": 0.4591193467336683, "mlu_t1": 0.5854301507537689, "mlu": 0.5854301507537689}
+{"instance": "setA-09", "mode": "myopic", "budget": 150, "used": 7, "mlu_t0": 0.5053842105263158, "mlu_t1": 0.84965, "mlu": 0.84965}
+{"instance": "setA-13", "mode": "myopic", "budget": 150, "used": 148, "mlu_t0": 0.03888885, "mlu_t1": 0.0410256, "mlu": 0.0410256}
+{"instance": "setA-16", "mode": "myopic", "budget": 150, "used": 148, "mlu_t0": 0.10860650000000001, "mlu_t1": 0.1311475, "mlu": 0.1311475}
+== budget done in 94s
+{"instance": "setA-01", "cut": [0.929383899821109, 0.3064458121827411], "cut_s": 1.3115559000289068, "lp_vars_est": 1280, "lp": [0.929383899821109, 0.3064458121827411], "lp_plain": [0.5604375404530744, 0.2735973060344828
+{"instance": "setA-02", "cut": [0.5485780439121757, 0.4954668261562998], "cut_s": 1.2579565000487491, "lp_vars_est": 3300, "lp": [0.5485780439121757, 0.6242674641148325], "lp_plain": [0.5387698656429943, 0.62426746411483
+{"instance": "setA-03", "cut": [0.4379868686868687, 0.4026123266563944], "cut_s": 1.3287619999609888, "lp_vars_est": 3750, "lp": [0.6336611556982343, 0.4026123266563944], "lp_plain": [0.6336611556982343, 0.40261232665639
+{"instance": "setA-04", "cut": [0.45906780303030303, 0.5811439393939394], "cut_s": 1.5950252999318764, "lp_vars_est": 12000, "lp": [0.4590678030303031, 0.5811439393939394], "lp_plain": [0.3817130708661417, 0.483218897637
+{"instance": "setA-05", "cut": [0.11552374457848462, 0.20498587519516004], "cut_s": 1.6454373000888154, "lp_vars_est": 25740, "lp": [0.11552374457848462, 0.20498587519516004], "lp_plain": [0.11552374457848462, 0.20498587
+{"instance": "setA-06", "cut": [0.09859155, 0.08066581818181817], "cut_s": 2.6869107000529766, "lp_vars_est": 49500, "lp": [0.09859155, 0.08066581818181819], "lp_plain": [0.09859155, 0.08066581818181819], "lp_s": 4.62509
+{"instance": "setA-07", "cut": [0.9079894409937891, 0.6629213483146067], "cut_s": 2.238915800000541, "lp_vars_est": 49500, "lp": [0.907989440993789, 0.6629213483146067], "lp_plain": [0.907989440993789, 0.6629213483146067
+{"instance": "setA-08", "cut": [0.3189036974295927, 0.2595717642761319], "cut_s": 5.261655199923553, "lp_vars_est": 70632, "lp": [0.3189036974295927, 0.25957176427613193], "lp_plain": [0.3189036974295927, 0.2595717642761
+{"instance": "setA-09", "cut": [0.5053842105263158, 0.84965], "cut_s": 6.2231907999375835, "lp_vars_est": 83250, "lp": [0.5053842105263158, 0.84965], "lp_plain": [0.4254420600858369, 0.84965], "lp_s": 11.193212399957702}
+{"instance": "setA-10", "cut": [0.068323, 0.05900621428571429], "cut_s": 12.139361800043844, "lp_vars_est": 144900, "lp": [0.068323, 0.06438127692307692], "lp_plain": [null, null], "lp_s": 51.06015760009177}
+{"instance": "setA-11", "cut": [0.6131325581395348, 0.7857889570552147], "cut_s": 16.118029300007038, "lp_vars_est": 161000, "lp": [0.6131325581395348, 0.7857889570552147], "lp_plain": [null, null], "lp_s": 9.03679209994
+{"instance": "setA-12", "cut": [0.5789473684210525, 0.8798725921431821], "cut_s": 11.77886339998804, "lp_vars_est": 147272, "lp": [0.5789473684210525, 0.8798725921431821], "lp_plain": [null, null], "lp_s": 9.724548199912
+{"instance": "setA-13", "cut": [0.03885, 0.0407925], "cut_s": 14.665902799926698, "lp_vars_est": 200000, "lp": [0.03885000000000001, 0.0407925], "lp_plain": [null, null], "lp_s": 51.90113589994144}
+{"instance": "setA-14", "cut": [0.42390969475150037, 0.5074478756566103], "cut_s": 28.183923000004143, "lp_vars_est": 250408, "lp": [null, null], "lp_plain": [null, null], "lp_s": null}
+{"instance": "setA-15", "cut": [0.825206, 0.8986958083832335], "cut_s": 27.361752799944952, "lp_vars_est": 265000, "lp": [null, null], "lp_plain": [null, null], "lp_s": null}
+{"instance": "setA-16", "cut": [0.0385929, 0.04405736666666667], "cut_s": 33.919996599899605, "lp_vars_est": 363000, "lp": [null, null], "lp_plain": [null, null], "lp_s": null}
+{"instance": "setA-17", "cut": [0.4241923414331185, 0.36545802344538464], "cut_s": 36.704607199993916, "lp_vars_est": 379730, "lp": [null, null], "lp_plain": [null, null], "lp_s": null}
+{"instance": "setA-18", "cut": [0.6333654970760234, 0.9999987654320988], "cut_s": 27.947892799973488, "lp_vars_est": 447000, "lp": [null, null], "lp_plain": [null, null], "lp_s": null}
+{"instance": "setA-19", "cut": [0.04683839333333333, 0.04683839333333334], "cut_s": 32.46445189998485, "lp_vars_est": 599400, "lp": [null, null], "lp_plain": [null, null], "lp_s": null}
+{"instance": "setA-20", "cut": [0.9913123853211006, 0.7459536697247706], "cut_s": 42.877792999963276, "lp_vars_est": 798000, "lp": [null, null], "lp_plain": [null, null], "lp_s": null}
+== bounds done in 174s
+{"status": "Optimal", "objective": 0.9293838998211091, "dual_bound": 0.9293838998211091, "gap": 0.0, "seconds": 8.917277800035663, "build_seconds": 3.5597488000057638, "binaries": 26000, "columns": 39721, "rows": 27680, 
+{"status": "Optimal", "objective": 0.9030747093023255, "dual_bound": 0.9030747093023255, "gap": 0.0, "seconds": 23.222389900009148, "build_seconds": 12.471257700002752, "binaries": 70650, "columns": 107236, "rows": 73560
+{"status": "Optimal", "objective": 0.9435434146341464, "dual_bound": 0.9435434146341464, "gap": 0.0, "seconds": 71.54258970008232, "build_seconds": 17.037822000100277, "binaries": 92200, "columns": 139261, "rows": 94660,
+== ilp done in 77s

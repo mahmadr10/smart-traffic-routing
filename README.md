@@ -1,0 +1,123 @@
+# Smart Traffic Routing During Maintenance
+
+Segment routing with limited route changes, on the EURO/ROADEF 2026 challenge data (dataset A).
+Design and Analysis of Algorithms Project, NUST SEECS.
+
+Group: Nameer Ahmed (454029), Muhammad Ahmad (461348), Abdullah Hassan (479819).
+
+## What it does
+
+Given a network, a traffic matrix and a maintenance scenario, the solver picks up to two waypoints
+for every demand at every time step so that the most loaded link (MLU) is as low as possible, while the
+number of route changes between steps stays within the budget. It writes a solution file in the
+official `srpaths` format.
+
+The pipeline follows the design report:
+
+| Part | File | Method |
+|---|---|---|
+| SP1 shortest distances | `srte/shortest_paths.py` | Dijkstra from every router, only affected destinations redone after a failure |
+| SP2 ECMP split | `srte/ecmp.py` | DP over the shortest-path DAG, cached per segment and per path |
+| SP3 load tracking | `srte/loads.py` | Incremental loads, lazy max-heap, lexicographic move test on touched links |
+| SP4 waypoints | `srte/planner.py`, `srte/alternatives.py` | Simulated annealing, then busiest-link-first greedy and iterated local search on a detour-sorted shortlist |
+| SP5 budgeted repair | `srte/planner.py` | Greedy by MLU drop per unit of budget |
+| SP6 quality bounds | `srte/bounds.py` | LP on usable links, dominator cut bound, exact ILP (HiGHS) |
+| Alternatives | `srte/alternatives.py` | Simulated annealing, knapsack DP repair, re-optimise and truncate |
+
+## Results on dataset A (45 s per instance, seed 0)
+
+- All 20 solutions are accepted by the official checker; the budget is never exceeded.
+- MLU is 42.6% lower than plain shortest-path routing on average.
+- On 14 of the 20 instances the MLU equals a proven lower bound (LP on usable links, dominator cut
+  bound or exact ILP), so those plans are optimal. On setA-01, 02 and 03 the exact ILP confirms it.
+- Every instance runs in under 46 s and under 200 MB.
+
+Per-instance numbers are in `results/summary_main.csv`; the report explains every experiment.
+
+## Requirements
+
+Python 3.10 or newer and the packages in `requirements.txt`:
+
+```
+pip install -r requirements.txt
+```
+
+The dataset is expected next to this folder, as it was delivered:
+
+```
+DAA/
+  challenge-roadef-2026-v1.1.0 (1)/challenge-roadef-2026-v1.1.0/setA/   <- dataset (read only)
+  SmartTrafficRouting/                                                   <- this project
+```
+
+Use `--data` to point somewhere else. The dataset folder is never written to.
+
+## Running
+
+Solve one instance (solution goes to `results/solutions/`):
+
+```
+python run.py --instance setA-04
+```
+
+Solve all 20 instances of set A with a 45 s search limit each:
+
+```
+python run.py --instance all --time 45
+```
+
+Use the challenge's own command format:
+
+```
+python run.py --net X-net.json --tm X-tm.json --scenario X-scenario.json --out X-srpaths.json
+```
+
+Options: `--time` search limit in seconds (default 45), `--seed` (default 0), `--shortlist` waypoints
+tried per demand (default 20).
+
+## Tests
+
+```
+python -m unittest discover -s tests -v
+```
+
+The 12 tests include the worked example of the challenge subject (split ratios of its Table 2, the load
+0.3125, the MLU drop from 0.4375 to 0.375 with waypoint v4, and the budget distances of its Table 1).
+
+## Validation with the official checker
+
+`srte/solution.py` contains a Python re-implementation of the checker rules, and every run checks its
+own output with it. To run Orange's official C++ checker as well (needs Docker and git):
+
+```
+bash scripts/validate_official.sh "../challenge-roadef-2026-v1.1.0 (1)/challenge-roadef-2026-v1.1.0"
+```
+
+The script builds the checker from the sources shipped with the dataset inside a Debian container
+(g++ 12) and writes one JSON result per instance to `results/official_checker.jsonl`.
+`python experiments/compare_checkers.py` then compares the official numbers with ours.
+
+## Reproducing the experiments
+
+```
+python experiments/run_experiments.py main sp1 sp2 sp3 sa greedy first seeds timelimit shortlist repair budget bounds ilp --workers 4
+python experiments/extra_lp.py setA-16 1500     # optional: LP bound beyond the default size cap
+python experiments/make_figures.py
+```
+
+The full set takes about 1.5 hours on a 4-core laptop. Raw results are written to
+`results/exp_*.json`, figures to `results/figures/` and a per-instance table to
+`results/summary_main.csv`.
+
+## Layout
+
+```
+run.py                  command line entry point
+srte/                   solver package
+experiments/            experiment harness, figures, checker comparison
+tests/                  unit tests
+scripts/                official checker build and validation
+results/                solutions, raw results, figures, tables
+report/                 report generator and the final report
+presentation/           slide generator and the slides
+```

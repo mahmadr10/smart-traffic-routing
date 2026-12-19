@@ -1,0 +1,50 @@
+[
+ {
+  "status": "Optimal",
+  "objective": 0.9293838998211091,
+  "dual_bound": 0.9293838998211091,
+  "gap": 0.0,
+  "seconds": 8.917277800035663,
+  "build_seconds": 3.5597488000057638,
+  "binaries": 26000,
+  "columns": 39721,
+  "rows": 27680,
+  "nonzeros": 410762,
+  "options_per_demand": 325.0,
+  "instance": "setA-01",
+  "n": 20,
+  "k": 40
+ },
+ {
+  "status": "Optimal",
+  "objective": 0.9030747093023255,
+  "dual_bound": 0.9030747093023255,
+  "gap": 0.0,
+  "seconds": 23.222389900009148,
+  "build_seconds": 12.471257700002752,
+  "binaries": 70650,
+  "columns": 107236,
+  "rows": 73560,
+  "nonzeros": 1146529,
+  "options_per_demand": 785.0,
+  "instance": "setA-02",
+  "n": 30,
+  "k": 45
+ },
+ {
+  "status": "Optimal",
+  "objective": 0.9435434146341464,
+  "dual_bound": 0.9435434146341464,
+  "gap": 0.0,
+  "seconds": 71.54258970008232,
+  "build_seconds": 17.037822000100277,
+  "binaries": 92200,
+  "columns": 139261,
+  "rows": 94660,
+  "nonzeros": 1625974,
+  "options_per_demand": 2305.0,
+  "instance": "setA-03",
+  "n": 50,
+  "k": 20
+ }
+]
