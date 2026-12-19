@@ -3,7 +3,7 @@
 Segment routing with limited route changes, on the EURO/ROADEF 2026 challenge data (dataset A).
 Design and Analysis of Algorithms Project, NUST SEECS.
 
-Group: Nameer Ahmed (454029), Muhammad Ahmad (461348), Abdullah Hassan (479819).
+Group: Nameer Ahmed, Muhammad Ahmad, Abdullah Hassan 
 
 ## What it does
 
