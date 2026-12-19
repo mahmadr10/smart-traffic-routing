@@ -1,7 +1,7 @@
 # Smart Traffic Routing During Maintenance
 
 Segment routing with limited route changes, on the EURO/ROADEF 2026 challenge data (dataset A).
-Design and Analysis of Algorithms Project, NUST SEECS.
+Design and Analysis of Algorithms Project
 
 Group: Nameer Ahmed, Muhammad Ahmad, Abdullah Hassan 
 
