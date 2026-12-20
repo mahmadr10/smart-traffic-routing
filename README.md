@@ -118,6 +118,6 @@ experiments/            experiment harness, figures, checker comparison
 tests/                  unit tests
 scripts/                official checker build and validation
 results/                solutions, raw results, figures, tables
-report/                 report generator and the final report
-presentation/           slide generator and the slides
+report/                 the final report (Word and PDF)
+presentation/           the slides (PowerPoint and PDF)
 ```
