@@ -79,6 +79,11 @@ def lower_bounds():
         for r in ilp:
             if r.get("dual_bound") is not None:
                 out[r["instance"]] = max(out.get(r["instance"], 0), r["dual_bound"])
+    for r in load("exact") or []:
+        ex = r["exact"]
+        best = ex["mlu"] if ex["optimal"] else ex["bound"]
+        if best is not None:
+            out[r["instance"]] = max(out.get(r["instance"], 0), best)
     return out
 
 
@@ -89,7 +94,7 @@ def fig_mlu(main, lb):
     bound = [lb.get(n, np.nan) for n in names]
     fig, ax = plt.subplots(figsize=(9, 3.4))
     bars(ax, [short(n) for n in names], [spr, ours, bound],
-         ["Shortest paths only (ECMP)", "Our plan", "Lower bound (LP / cut / ILP)"], ["#b9b9b9", BLUE, ORANGE])
+         ["Shortest paths only (ECMP)", "Our plan", "Lower bound (LP / cut / ILP / exact)"], ["#b9b9b9", BLUE, ORANGE])
     ax.set_ylabel("MLU, worst time step")
     ax.set_ylim(0, 1.08)
     ax.legend(ncol=3, loc="upper center", bbox_to_anchor=(0.5, 1.16))

@@ -16,6 +16,7 @@ from srte.annealing import simulated_annealing  # noqa: E402
 from srte.alternatives import recompute_all_mlu, resort_mlu, repair_knapsack, repair_truncate  # noqa: E402
 from srte.bounds import cut_bound, ilp_exact, lp_bound, volume_bound  # noqa: E402
 from srte.ecmp import SplitEngine  # noqa: E402
+from srte.exact import colgen_bound, critical_link_search  # noqa: E402
 from srte.instance import Instance, find_dataset  # noqa: E402
 from srte.loads import LoadState  # noqa: E402
 from srte.planner import Planner  # noqa: E402
@@ -300,6 +301,34 @@ def job_ilp(args):
     return r
 
 
+def job_exact(args):
+    """Closes the gap of an instance whose bound did not meet the plan: column generation bound,
+    then exact search on critical links; if a better plan exists, one that fits the budget."""
+    name, limit = args
+    inst = load(name)
+    eng = SplitEngine(inst)
+    paths, _ = solution.read(inst, os.path.join(OUT, "solutions", name + "-srpaths.json"))
+    st = LoadState(inst, eng, [list(p) for p in paths])
+    t = int(np.argmax([st.mlu(x) for x in range(inst.h)]))
+    rec = {"instance": name, "t": t, "ours": st.mlu()}
+    rec["colgen"] = colgen_bound(inst, eng, t, paths[t], 600)
+    seed = rec["colgen"]["tight_links"]
+    ex = critical_link_search(inst, eng, t, paths, time_limit=limit, seed_links=seed)
+    ex.pop("plan", None)
+    rec["exact"] = ex
+    if ex["optimal"] and ex["mlu"] < rec["ours"] * (1 - 1e-9) and t > 0:
+        bud = critical_link_search(inst, eng, t, paths, base_paths=paths[t - 1], time_limit=limit, seed_links=seed)
+        plan = bud.pop("plan", None)
+        rec["budgeted"] = bud
+        if plan is not None:
+            os.makedirs(os.path.join(OUT, "solutions_exact"), exist_ok=True)
+            f = os.path.join(OUT, "solutions_exact", name + "-srpaths.json")
+            solution.write(inst, plan, f)
+            chk = solution.check(inst, f, engine=eng)
+            rec["improved"] = {"valid": chk["valid"], "mlu": chk["mlu"], "cost": chk["total_cost"]}
+    return rec
+
+
 def job_volume(name):
     inst = load(name)
     eng = SplitEngine(inst)
@@ -398,6 +427,8 @@ def main():
                      for n in ["setA-06", "setA-10", "setA-13", "setA-16", "setA-19"]
                      for x in (0.25, 0.5, 0.75, 1.0) for s in (0, 1, 2)]
             save("sashare", pool_map(job_solve, items, W))
+        elif which == "exact":
+            save("exact", pool_map(job_exact, [(n, 1800) for n in ["setA-04", "setA-13", "setA-14"]], 3))
         elif which == "volume":
             save("volume", [job_volume(n) for n in NAMES])
         print(f"== {which} done in {time.time() - start:.0f}s", flush=True)

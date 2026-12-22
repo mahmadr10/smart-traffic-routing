@@ -13,6 +13,7 @@ sys.path.insert(0, ROOT)
 from srte import solution  # noqa: E402
 from srte.bounds import cut_bound, ilp_exact, lp_bound, usable_arcs, volume_bound  # noqa: E402
 from srte.ecmp import SplitEngine  # noqa: E402
+from srte.exact import colgen_bound, critical_link_search  # noqa: E402
 from srte.instance import Instance  # noqa: E402
 from srte.loads import LoadState, change_cost, lex_compare, lex_less  # noqa: E402
 from srte.planner import Planner  # noqa: E402
@@ -224,6 +225,24 @@ class Bounds(unittest.TestCase):
         cost = sum(change_cost(int(self.inst.src[d]), int(self.inst.dst[d]), chk_paths[0][d], chk_paths[1][d])
                    for d in range(self.inst.k))
         self.assertLessEqual(cost, self.inst.budget[1])
+
+    def test_exact_search_matches_ilp(self):
+        r = ilp_exact(self.inst, self.eng, time_limit=60)
+        st, _ = solve(self.inst, time_limit=2)
+        paths = [list(p) for p in st.paths]
+        ex = critical_link_search(self.inst, self.eng, 1, paths, time_limit=60, first_links=1)
+        self.assertTrue(ex["optimal"])
+        self.assertLessEqual(ex["mlu"], r["objective"] + 1e-9)
+        self.assertLessEqual(lp_bound(self.inst, self.eng, 1)["bound"], ex["mlu"] + 1e-9)
+        cg = colgen_bound(self.inst, self.eng, 1, paths[1], 60)
+        self.assertLessEqual(cg["bound"], ex["mlu"] + 1e-9)
+        self.assertGreaterEqual(cg["bound"], lp_bound(self.inst, self.eng, 1)["bound"] - 1e-9)
+        bud = critical_link_search(self.inst, self.eng, 1, paths, base_paths=paths[0], time_limit=60, first_links=1)
+        self.assertTrue(bud["optimal"])
+        plan = bud["plan"]
+        used = sum(change_cost(int(self.inst.src[d]), int(self.inst.dst[d]), tuple(plan[0][d]), tuple(plan[1][d]))
+                   for d in range(self.inst.k))
+        self.assertLessEqual(used, self.inst.budget[1])
 
 
 if __name__ == "__main__":

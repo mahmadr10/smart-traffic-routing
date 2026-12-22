@@ -23,16 +23,20 @@ The pipeline follows the design report:
 | SP3 load tracking | `srte/loads.py` | Incremental loads, lazy max-heap, lexicographic move test on touched links |
 | SP4 waypoints | `srte/planner.py`, `srte/alternatives.py` | Simulated annealing, then busiest-link-first greedy and iterated local search on a detour-sorted shortlist |
 | SP5 budgeted repair | `srte/planner.py` | Greedy by MLU drop per unit of budget |
-| SP6 quality bounds | `srte/bounds.py` | LP on usable links, dominator cut bound, exact ILP (HiGHS); volume bound as an alternative |
+| SP6 quality bounds | `srte/bounds.py`, `srte/exact.py` | LP on usable links, dominator cut bound, exact ILP (HiGHS), column generation and exact search on critical links; volume bound as an alternative |
 | Alternatives | `srte/alternatives.py` | Simulated annealing, knapsack DP repair, re-optimise and truncate |
 
 ## Results on dataset A (45 s per instance, seed 0)
 
 - All 20 solutions are accepted by the official checker; the budget is never exceeded.
 - MLU is 42.6% lower than plain shortest-path routing on average.
-- 14 of the 20 plans are proven optimal. On 12 of them the MLU equals the LP or dominator cut bound,
-  which holds for any segment routing plan. On setA-02 and setA-03 it equals the exact ILP optimum over
-  plans with at most two waypoints (the limit the solver uses).
+- 16 of the 20 plans are proven optimal. On 12 of them the MLU equals the LP or dominator cut bound,
+  which holds for any segment routing plan. On setA-02 and setA-03 it equals the exact ILP optimum, and on
+  setA-13 and setA-14 the exact search on critical links proves it, both over plans with at most two
+  waypoints (the limit the solver uses).
+- On setA-04 the exact search found the optimum (MLU 0.581237, 0.3% below the solver's plan) within the
+  budget. That plan is in `results/solutions_exact/` and is accepted by the official checker, so 17 of the
+  20 instances have a proven optimal plan.
 - Every instance runs in under 46 s and under 200 MB.
 
 Per-instance numbers are in `results/summary_main.csv`; the report explains every experiment.
@@ -83,9 +87,9 @@ tried per demand (default 20).
 python -m unittest discover -s tests -v
 ```
 
-The 15 tests include the worked example of the challenge subject (split ratios of its Table 2, the load
+The 16 tests include the worked example of the challenge subject (split ratios of its Table 2, the load
 0.3125, the MLU drop from 0.4375 to 0.375 with waypoint v4, and the budget distances of its Table 1),
-and checks of the LP, cut, volume and ILP bounds against random plans and the solver.
+and checks of the LP, cut, volume, ILP and critical-link bounds against random plans, the solver and each other.
 
 ## Validation with the official checker
 
@@ -103,7 +107,7 @@ The script builds the checker from the sources shipped with the dataset inside a
 ## Reproducing the experiments
 
 ```
-python experiments/run_experiments.py main ils ilsseeds seeds sa greedy first sashare timelimit shortlist repair budget sp1 sp2 sp3 bounds volume ilp --workers 4
+python experiments/run_experiments.py main ils ilsseeds seeds sa greedy first sashare timelimit shortlist repair budget sp1 sp2 sp3 bounds volume ilp exact --workers 4
 python experiments/extra_lp.py setA-16 1500     # optional: LP bound beyond the default size cap
 python experiments/make_figures.py
 ```
@@ -123,6 +127,7 @@ experiments/            experiment harness, figures, checker comparison
 tests/                  unit tests
 scripts/                official checker build and validation
 results/                solutions, raw results, figures, tables
+results/solutions_exact/  the setA-04 plan found by the exact search
 report/                 the final report (Word and PDF)
 presentation/           the slides (PowerPoint and PDF)
 ```

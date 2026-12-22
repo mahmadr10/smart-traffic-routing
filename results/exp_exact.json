@@ -1,0 +1,149 @@
+[
+ {
+  "instance": "setA-04",
+  "t": 1,
+  "ours": 0.5828095477386934,
+  "colgen": {
+   "t": 1,
+   "bound": 0.5811439393939393,
+   "lp": 0.5811439393939393,
+   "rounds": 2,
+   "columns": 234,
+   "seconds": 0.14995700004510581,
+   "tight_links": [
+    25,
+    86
+   ]
+  },
+  "exact": {
+   "t": 1,
+   "budgeted": false,
+   "optimal": true,
+   "mlu": 0.5812374371859297,
+   "rounds": [
+    {
+     "links": 5,
+     "columns": 1263,
+     "status": 0,
+     "bound": 0.5812374371859296,
+     "seconds": 1.7081526999827474,
+     "full_mlu": 0.6808778781038374
+    },
+    {
+     "links": 6,
+     "columns": 1894,
+     "status": 0,
+     "bound": 0.5812374371859296,
+     "seconds": 3.2520569000625983,
+     "full_mlu": 1.8116054347826085
+    },
+    {
+     "links": 7,
+     "columns": 2154,
+     "status": 0,
+     "bound": 0.5812374371859296,
+     "seconds": 4.770274200011045,
+     "full_mlu": 0.5812374371859297
+    }
+   ],
+   "bound": 0.5812374371859296,
+   "seconds": 4.779212099965662
+  },
+  "budgeted": {
+   "t": 1,
+   "budgeted": true,
+   "optimal": true,
+   "mlu": 0.5812371859296483,
+   "rounds": [
+    {
+     "links": 5,
+     "columns": 1263,
+     "status": 0,
+     "bound": 0.5812371859296483,
+     "seconds": 0.9262738000834361,
+     "full_mlu": 0.5812371859296483
+    }
+   ],
+   "bound": 0.5812371859296483,
+   "seconds": 0.932392799993977
+  },
+  "improved": {
+   "valid": true,
+   "mlu": [
+    0.4795597989949748,
+    0.5812371859296482
+   ],
+   "cost": 24
+  }
+ },
+ {
+  "instance": "setA-13",
+  "t": 1,
+  "ours": 0.0410256,
+  "colgen": {
+   "t": 1,
+   "bound": 0.040792499999999995,
+   "lp": 0.040792499999999995,
+   "rounds": 1,
+   "columns": 3029,
+   "seconds": 1.3778220999520272,
+   "tight_links": [
+    275,
+    531
+   ]
+  },
+  "exact": {
+   "t": 1,
+   "budgeted": false,
+   "optimal": true,
+   "mlu": 0.0410256,
+   "start_is_optimal": true,
+   "rounds": [
+    {
+     "links": 5,
+     "columns": 19782,
+     "status": 0,
+     "bound": 0.041025599999999975,
+     "seconds": 135.18293650005944
+    }
+   ],
+   "bound": 0.041025599999999975,
+   "seconds": 135.1829859999707
+  }
+ },
+ {
+  "instance": "setA-14",
+  "t": 1,
+  "ours": 0.5176214518119601,
+  "colgen": {
+   "t": 1,
+   "bound": 0.5074478756566103,
+   "lp": 0.5074478756566103,
+   "rounds": 1,
+   "columns": 625,
+   "seconds": 1.8770111000631005,
+   "tight_links": [
+    290,
+    292
+   ]
+  },
+  "exact": {
+   "t": 1,
+   "budgeted": false,
+   "optimal": true,
+   "mlu": 0.5176214518119601,
+   "start_is_optimal": true,
+   "rounds": [
+    {
+     "links": 5,
+     "columns": 6861,
+     "status": 0,
+     "bound": 0.5176214518119601,
+     "seconds": 76.58866330003366
+    }
+   ],
+   "bound": 0.5176214518119601,
+   "seconds": 76.58868980000261
+  }
+ }
+]
