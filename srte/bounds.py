@@ -73,7 +73,11 @@ def path_options(inst, eng, d, max_wp=2):
 def ilp_exact(inst, eng, time_limit=600, max_wp=2, warm_paths=None, threads=1):
     """Exact model of the problem restricted to at most max_wp waypoints, minimising the MLU over all
     time steps under the budget. Solved with HiGHS branch and bound."""
-    import highspy
+    try:
+        import highspy
+    except ImportError:
+        highspy = None
+    inf = highspy.kHighsInf if highspy else np.inf
 
     start = time.perf_counter()
     h, k = inst.h, inst.k
@@ -94,15 +98,15 @@ def ilp_exact(inst, eng, time_limit=600, max_wp=2, warm_paths=None, threads=1):
         row_lo.append(lo); row_hi.append(hi)
         return len(row_lo) - 1
 
-    lam = add_col(1.0, 0.0, highspy.kHighsInf, False, [])
+    lam = add_col(1.0, 0.0, inf, False, [])
     assign = {(t, d): add_row(1.0, 1.0) for t in range(h) for d in range(k)}
-    arc_row = {(t, a): add_row(-highspy.kHighsInf, 0.0) for t in range(h) for a in range(inst.m) if inst.up[t, a]}
+    arc_row = {(t, a): add_row(-inf, 0.0) for t in range(h) for a in range(inst.m) if inst.up[t, a]}
     for (t, a), r in arc_row.items():
         a_cols[lam].append((r, -1.0))
 
     seg_rows = {}
     if h > 1:
-        budget_rows = {t: add_row(-highspy.kHighsInf, float(inst.budget[t])) for t in range(1, h)}
+        budget_rows = {t: add_row(-inf, float(inst.budget[t])) for t in range(1, h)}
         for d in range(k):
             s, e = int(inst.src[d]), int(inst.dst[d])
             segs = set()
@@ -110,10 +114,10 @@ def ilp_exact(inst, eng, time_limit=600, max_wp=2, warm_paths=None, threads=1):
                 segs |= segments_of(s, p, e)
             for t in range(1, h):
                 for sg in segs:
-                    r1 = add_row(-highspy.kHighsInf, 0.0)
-                    r2 = add_row(-highspy.kHighsInf, 0.0)
+                    r1 = add_row(-inf, 0.0)
+                    r2 = add_row(-inf, 0.0)
                     seg_rows[(t, d, sg)] = (r1, r2)
-                    add_col(0.0, 0.0, highspy.kHighsInf, False, [(r1, -1.0), (r2, -1.0), (budget_rows[t], 1.0)])
+                    add_col(0.0, 0.0, inf, False, [(r1, -1.0), (r2, -1.0), (budget_rows[t], 1.0)])
 
     for t in range(h):
         for d in range(k):
@@ -139,6 +143,10 @@ def ilp_exact(inst, eng, time_limit=600, max_wp=2, warm_paths=None, threads=1):
         index.extend(r for r, _ in ent)
         value.extend(v for _, v in ent)
         starts.append(len(index))
+
+    if highspy is None:
+        return _milp_fallback(col_cost, lower, upper, integ, starts, index, value, row_lo, row_hi,
+                              lam, xid, h, k, time_limit, start, options)
 
     lp = highspy.HighsLp()
     lp.num_col_ = ncol
@@ -190,7 +198,51 @@ def ilp_exact(inst, eng, time_limit=600, max_wp=2, warm_paths=None, threads=1):
         "gap": float(info.mip_gap), "seconds": time.perf_counter() - start, "build_seconds": build,
         "binaries": int(sum(integ)), "columns": ncol, "rows": nrow, "nonzeros": len(index),
         "options_per_demand": float(np.mean([len(o) for o in options])), "paths": best_paths,
+        "solver": "highspy",
     }
+
+
+def _milp_fallback(col_cost, lower, upper, integ, starts, index, value, row_lo, row_hi, lam, xid, h, k,
+                   time_limit, start, options):
+    """Same model through SciPy's copy of HiGHS, for machines where the highspy package cannot load."""
+    from scipy.optimize import Bounds, LinearConstraint, milp
+
+    A = sp.csc_matrix((value, index, starts), shape=(len(row_lo), len(col_cost)))
+    build = time.perf_counter() - start
+    res = milp(np.array(col_cost), integrality=np.array(integ, dtype=int), bounds=Bounds(lower, upper),
+               constraints=LinearConstraint(A, row_lo, row_hi),
+               options={"time_limit": float(time_limit), "mip_rel_gap": 1e-6})
+    best_paths, obj = None, None
+    if res.x is not None:
+        obj = float(res.x[lam])
+        best_paths = [[()] * k for _ in range(h)]
+        for (t, d, p), j in xid.items():
+            if res.x[j] > 0.5:
+                best_paths[t][d] = p
+    status = "Optimal" if res.status == 0 else res.message
+    dual = getattr(res, "mip_dual_bound", None)
+    return {
+        "status": status, "objective": obj, "dual_bound": float(dual) if dual is not None else obj,
+        "gap": float(getattr(res, "mip_gap", 0.0) or 0.0), "seconds": time.perf_counter() - start,
+        "build_seconds": build, "binaries": int(sum(integ)), "columns": len(col_cost), "rows": len(row_lo),
+        "nonzeros": len(index), "options_per_demand": float(np.mean([len(o) for o in options])),
+        "paths": best_paths, "solver": "scipy.milp (HiGHS)",
+    }
+
+
+def volume_bound(inst, eng, t):
+    """Every unit of demand d crosses at least hops(s_d, t_d) usable arcs, and the arcs together hold at
+    most MLU times their total capacity, so MLU >= sum_d v(d) hops(d) / sum_a c(a)."""
+    from scipy.sparse.csgraph import shortest_path
+
+    ok = usable_arcs(inst, eng, t)
+    arcs = np.flatnonzero(ok)
+    g = sp.csr_matrix((np.ones(len(arcs)), (inst.tail[arcs], inst.head[arcs])), shape=(inst.n, inst.n))
+    srcs = np.unique(inst.src)
+    hops = shortest_path(g, unweighted=True, indices=srcs)
+    row = {int(s): i for i, s in enumerate(srcs)}
+    h = np.array([hops[row[int(s)], int(e)] for s, e in zip(inst.src, inst.dst)])
+    return float((inst.vol[:, t] * h).sum() / inst.cap[arcs].sum())
 
 
 def cut_bound(inst, eng, t):

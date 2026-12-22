@@ -157,15 +157,17 @@ def fig_sp4(main, alts):
 
 def fig_budget(rows):
     insts = sorted({r["instance"] for r in rows})
-    fig, axes = plt.subplots(1, len(insts), figsize=(9, 2.6), sharey=False)
+    fig, axes = plt.subplots(1, len(insts), figsize=(10, 2.8), sharey=False)
+    fig.subplots_adjust(wspace=0.42)
     for ax, n in zip(np.atleast_1d(axes), insts):
         for mode, c, lab in [("robust", BLUE, "Planned for both steps"), ("myopic", ORANGE, "Planned for step 0 only")]:
             rr = sorted([r for r in rows if r["instance"] == n and r["mode"] == mode], key=lambda r: r["budget"])
             ax.plot([r["budget"] for r in rr], [r["mlu"] for r in rr], color=c, marker="o", markersize=4, label=lab)
         ax.set_title(n, fontsize=9, color=INK)
         ax.set_xlabel("Budget at step 1")
+        ax.set_xticks([0, 50, 100, 150])
     np.atleast_1d(axes)[0].set_ylabel("MLU, worst step")
-    np.atleast_1d(axes)[0].legend(loc="upper center", bbox_to_anchor=(2.3, 1.32), ncol=2)
+    np.atleast_1d(axes)[0].legend(loc="upper center", bbox_to_anchor=(2.45, 1.32), ncol=2)
     fig.savefig(os.path.join(FIG, "fig_budget.png"))
     plt.close(fig)
 

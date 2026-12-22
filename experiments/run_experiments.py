@@ -14,15 +14,15 @@ sys.path.insert(0, ROOT)
 from srte import solution  # noqa: E402
 from srte.annealing import simulated_annealing  # noqa: E402
 from srte.alternatives import recompute_all_mlu, resort_mlu, repair_knapsack, repair_truncate  # noqa: E402
-from srte.bounds import cut_bound, ilp_exact, lp_bound  # noqa: E402
+from srte.bounds import cut_bound, ilp_exact, lp_bound, volume_bound  # noqa: E402
 from srte.ecmp import SplitEngine  # noqa: E402
-from srte.instance import Instance  # noqa: E402
+from srte.instance import Instance, find_dataset  # noqa: E402
 from srte.loads import LoadState  # noqa: E402
 from srte.planner import Planner  # noqa: E402
 from srte.shortest_paths import all_distances, bellman_ford_to, floyd_warshall  # noqa: E402
 from srte.solve import solve  # noqa: E402
 
-DATA = os.path.join(ROOT, "..", "challenge-roadef-2026-v1.1.0 (1)", "challenge-roadef-2026-v1.1.0", "setA")
+DATA = find_dataset()
 OUT = os.path.join(ROOT, "results")
 NAMES = [f"setA-{i:02d}" for i in range(1, 21)]
 
@@ -284,18 +284,28 @@ def job_bounds(args):
 
 
 def job_ilp(args):
-    name, limit = args
+    name, limit = args[:2]
+    cold = len(args) > 2 and args[2]
     inst = load(name)
     eng = SplitEngine(inst)
     warm = None
     f = os.path.join(OUT, "solutions", name + "-srpaths.json")
-    if os.path.exists(f):
+    if os.path.exists(f) and not cold:
         warm, _ = solution.read(inst, f)
     r = ilp_exact(inst, eng, time_limit=limit, warm_paths=warm, threads=2)
     r.pop("paths")
     r["instance"] = name
+    r["warm_start"] = warm is not None
     r["n"], r["k"] = inst.n, inst.k
     return r
+
+
+def job_volume(name):
+    inst = load(name)
+    eng = SplitEngine(inst)
+    t0 = time.perf_counter()
+    vb = [volume_bound(inst, eng, t) for t in range(inst.h)]
+    return {"instance": name, "volume": vb, "volume_s": time.perf_counter() - t0}
 
 
 def pool_map(fn, items, workers):
@@ -383,6 +393,15 @@ def main():
             save("bounds", pool_map(job_bounds, [(n, 300, 250000) for n in NAMES], W))
         elif which == "ilp":
             save("ilp", pool_map(job_ilp, [(n, 900) for n in ["setA-01", "setA-02", "setA-03"]], 3))
+        elif which == "ilpcold":
+            save("ilpcold", pool_map(job_ilp, [(n, 900, True) for n in ["setA-01", "setA-02", "setA-03"]], 1))
+        elif which == "sashare":
+            items = [(n, f"share{x}_seed{s}", {"time_limit": T, "sa_share": x, "seed": s}, False)
+                     for n in ["setA-06", "setA-10", "setA-13", "setA-16", "setA-19"]
+                     for x in (0.25, 0.5, 0.75, 1.0) for s in (0, 1, 2)]
+            save("sashare", pool_map(job_solve, items, W))
+        elif which == "volume":
+            save("volume", [job_volume(n) for n in NAMES])
         print(f"== {which} done in {time.time() - start:.0f}s", flush=True)
 
 

@@ -8,9 +8,9 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
 from srte import solution  # noqa: E402
-from srte.instance import Instance  # noqa: E402
+from srte.instance import Instance, find_dataset  # noqa: E402
 
-DATA = os.path.join(ROOT, "..", "challenge-roadef-2026-v1.1.0 (1)", "challenge-roadef-2026-v1.1.0", "setA")
+DATA = find_dataset()
 
 
 def main():

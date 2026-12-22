@@ -11,6 +11,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
 from srte import solution  # noqa: E402
+from srte.bounds import cut_bound, ilp_exact, lp_bound, usable_arcs, volume_bound  # noqa: E402
 from srte.ecmp import SplitEngine  # noqa: E402
 from srte.instance import Instance  # noqa: E402
 from srte.loads import LoadState, change_cost, lex_compare, lex_less  # noqa: E402
@@ -154,6 +155,75 @@ class Properties(unittest.TestCase):
         doc = solution.to_json(inst, paths)
         self.assertEqual(doc, {"srpaths": [{"d": 0, "t": 0, "w": [4]}, {"d": 0, "t": 1, "w": [4]}]})
         json.dumps(doc)
+
+
+def random_plans(inst, count, seed):
+    rng = random.Random(seed)
+    for _ in range(count):
+        paths = []
+        for d in range(inst.k):
+            s, e = int(inst.src[d]), int(inst.dst[d])
+            pool = [w for w in range(inst.n) if w not in (s, e)]
+            paths.append(tuple(rng.sample(pool, rng.randrange(3))))
+        yield paths
+
+
+class Bounds(unittest.TestCase):
+    """A lower bound is valid only if no routable plan goes below it, so every bound is checked
+    against random plans, against the solver, and against the exact ILP."""
+
+    def setUp(self):
+        self.inst = toy()
+        self.eng = SplitEngine(self.inst)
+
+    def plan_loads(self, paths):
+        st = LoadState(self.inst, self.eng)
+        for d, p in enumerate(paths):
+            if any(self.eng.path_unit(t, int(self.inst.src[d]), p, int(self.inst.dst[d])) is None
+                   for t in range(self.inst.h)):
+                return None
+            st.set_path(d, {t: p for t in range(self.inst.h)})
+        return st.util
+
+    def test_unusable_arcs_never_loaded(self):
+        for paths in random_plans(self.inst, 100, 7):
+            util = self.plan_loads(paths)
+            if util is None:
+                continue
+            for t in range(self.inst.h):
+                self.assertTrue(np.all(util[t, ~usable_arcs(self.inst, self.eng, t)] == 0))
+
+    def test_bounds_below_every_plan(self):
+        b = {t: (lp_bound(self.inst, self.eng, t)["bound"], cut_bound(self.inst, self.eng, t)[0],
+                 volume_bound(self.inst, self.eng, t)) for t in range(self.inst.h)}
+        seen = 0
+        for paths in random_plans(self.inst, 300, 11):
+            util = self.plan_loads(paths)
+            if util is None:
+                continue
+            seen += 1
+            for t in range(self.inst.h):
+                for v in b[t]:
+                    self.assertLessEqual(v, util[t].max() + 1e-9)
+        self.assertGreater(seen, 50)
+        for t in range(self.inst.h):
+            self.assertLessEqual(b[t][2], b[t][0] + 1e-9)
+
+    def test_ilp_between_bounds_and_solver(self):
+        r = ilp_exact(self.inst, self.eng, time_limit=60)
+        self.assertEqual(r["status"], "Optimal")
+        st, stats = solve(self.inst, time_limit=2)
+        self.assertLessEqual(r["objective"], stats["mlu"] + 1e-9)
+        for t in range(self.inst.h):
+            self.assertLessEqual(lp_bound(self.inst, self.eng, t)["bound"], r["objective"] + 1e-9)
+            self.assertLessEqual(cut_bound(self.inst, self.eng, t)[0], r["objective"] + 1e-9)
+        util = self.plan_loads([r["paths"][0][d] for d in range(self.inst.k)])
+        if r["paths"][0] == r["paths"][1]:
+            self.assertAlmostEqual(util.max(), r["objective"])
+        chk_paths = [[tuple(p) for p in r["paths"][t]] for t in range(self.inst.h)]
+        cost = sum(change_cost(int(self.inst.src[d]), int(self.inst.dst[d]), chk_paths[0][d], chk_paths[1][d])
+                   for d in range(self.inst.k))
+        self.assertLessEqual(cost, self.inst.budget[1])
 
 
 if __name__ == "__main__":

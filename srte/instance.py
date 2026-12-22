@@ -3,6 +3,22 @@ import os
 
 import numpy as np
 
+CHALLENGE = os.path.join("challenge-roadef-2026-v1.1.0 (1)", "challenge-roadef-2026-v1.1.0", "setA")
+
+
+def find_dataset():
+    """Looks for set A in SRTE_DATA, inside the project, and next to the project or the folders above it."""
+    root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    places = [os.environ.get("SRTE_DATA", ""), os.path.join(root, "data", "setA"), os.path.join(root, "setA")]
+    up = root
+    for _ in range(3):
+        up = os.path.dirname(up)
+        places += [os.path.join(up, CHALLENGE), os.path.join(up, "setA")]
+    for p in places:
+        if p and os.path.isfile(os.path.join(p, "setA-01-net.json")):
+            return p
+    return None
+
 
 class Instance:
     def __init__(self, name, net, tm, scenario):
