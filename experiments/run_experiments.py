@@ -393,8 +393,6 @@ def main():
             save("bounds", pool_map(job_bounds, [(n, 300, 250000) for n in NAMES], W))
         elif which == "ilp":
             save("ilp", pool_map(job_ilp, [(n, 900) for n in ["setA-01", "setA-02", "setA-03"]], 3))
-        elif which == "ilpcold":
-            save("ilpcold", pool_map(job_ilp, [(n, 900, True) for n in ["setA-01", "setA-02", "setA-03"]], 1))
         elif which == "sashare":
             items = [(n, f"share{x}_seed{s}", {"time_limit": T, "sa_share": x, "seed": s}, False)
                      for n in ["setA-06", "setA-10", "setA-13", "setA-16", "setA-19"]

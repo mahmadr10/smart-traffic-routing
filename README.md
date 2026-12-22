@@ -103,7 +103,7 @@ The script builds the checker from the sources shipped with the dataset inside a
 ## Reproducing the experiments
 
 ```
-python experiments/run_experiments.py main ils ilsseeds seeds sa greedy first sashare timelimit shortlist repair budget sp1 sp2 sp3 bounds volume ilp ilpcold --workers 4
+python experiments/run_experiments.py main ils ilsseeds seeds sa greedy first sashare timelimit shortlist repair budget sp1 sp2 sp3 bounds volume ilp --workers 4
 python experiments/extra_lp.py setA-16 1500     # optional: LP bound beyond the default size cap
 python experiments/make_figures.py
 ```
